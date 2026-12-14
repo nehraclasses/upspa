@@ -1,0 +1,3300 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>उत्तर प्रदेश स्कूल पेरेंट्स एसोसिएशन (UPSPA) | सशक्त अभिभावक – श्रेष्ठ शिक्षा – उज्ज्वल भविष्य</title>
+  <meta name="description" content="Uttar Pradesh School Parents Association (UPSPA) - UP Fee Regulation Act 2018, RTE Act 2009, POCSO 2012 & Parent Grievance Portal." />
+  <style>
+    /* ==========================================================================
+       1. BRAND DESIGN TOKENS & LIGHT / DARK THEME VARIABLES
+       ========================================================================== */
+    :root {
+      --navy: #0B245B;
+      --navy-dark: #061538;
+      --navy-light: #183B8B;
+      --saffron: #F26522;
+      --saffron-hover: #D85212;
+      --green: #138808;
+      --green-hover: #0E6905;
+
+      --bg-body: #F3F6FB;
+      --bg-surface: #FFFFFF;
+      --bg-surface-alt: #EAF0F8;
+      --bg-header: #FFFFFF;
+      --text-primary: #111827;
+      --text-secondary: #374151;
+      --text-muted: #6B7280;
+      --border-color: #D5DFEC;
+      --shadow-sm: 0 2px 8px rgba(11, 36, 91, 0.06);
+      --shadow-md: 0 8px 24px rgba(11, 36, 91, 0.10);
+      --shadow-lg: 0 14px 34px rgba(11, 36, 91, 0.14);
+      --badge-bg: #E6EEFA;
+      --badge-text: #0B245B;
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+    }
+
+    html[data-theme="dark"] {
+      --bg-body: #081020;
+      --bg-surface: #101B33;
+      --bg-surface-alt: #172647;
+      --bg-header: #0D162B;
+      --text-primary: #F3F6FC;
+      --text-secondary: #CBD5E1;
+      --text-muted: #94A3B8;
+      --border-color: #25365C;
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.4);
+      --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.5);
+      --shadow-lg: 0 14px 34px rgba(0, 0, 0, 0.6);
+      --badge-bg: #1E325E;
+      --badge-text: #93C5FD;
+    }
+
+    /* ==========================================================================
+       2. RESET & BASE STYLES
+       ========================================================================== */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+      background-color: var(--bg-body);
+      color: var(--text-primary);
+      line-height: 1.65;
+      overflow-x: hidden;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img, svg {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    .tricolor-strip {
+      height: 5px;
+      width: 100%;
+      background: linear-gradient(90deg, var(--saffron) 0%, var(--saffron) 33.33%, #FFFFFF 33.33%, #FFFFFF 66.66%, var(--green) 66.66%, var(--green) 100%);
+    }
+
+    /* ==========================================================================
+       3. STICKY HEADER & GUARANTEED WORKING TOGGLE CONTROLS
+       ========================================================================== */
+    .top-bar {
+      background: var(--navy-dark);
+      color: #E2E8F0;
+      font-size: 0.82rem;
+      padding: 6px 0;
+    }
+
+    .top-bar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .top-bar-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .top-bar-group a:hover {
+      color: #FDBA74;
+    }
+
+    header.site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: var(--bg-header);
+      border-bottom: 2px solid var(--border-color);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .header-main {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 0;
+      gap: 12px;
+    }
+
+    .brand-link {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .logo-box {
+      width: 60px;
+      height: 60px;
+      flex-shrink: 0;
+      border-radius: 50%;
+      background: #FFFFFF;
+      border: 2.5px solid var(--saffron);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 3px 10px rgba(11, 36, 91, 0.16);
+    }
+
+    .logo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    #fallbackLogo {
+      display: none;
+      width: 100%;
+      height: 100%;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .brand-info h1 {
+      font-size: clamp(0.95rem, 1.9vw, 1.3rem);
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.2;
+    }
+
+    html[data-theme="dark"] .brand-info h1 {
+      color: #FFFFFF;
+    }
+
+    .acronym-pill {
+      display: inline-block;
+      background: var(--green);
+      color: #FFFFFF;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 1px 8px;
+      border-radius: 99px;
+      margin-left: 4px;
+      vertical-align: middle;
+    }
+
+    .brand-slogan {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--saffron);
+      margin-top: 2px;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .toggle-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 14px;
+      border-radius: 99px;
+      font-size: 0.85rem;
+      font-weight: 800;
+      cursor: pointer;
+      border: 2px solid transparent;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.15s ease, opacity 0.15s ease;
+      white-space: nowrap;
+      user-select: none;
+    }
+
+    .toggle-pill:hover {
+      transform: translateY(-1px);
+      opacity: 0.94;
+    }
+
+    .toggle-pill:active {
+      transform: scale(0.97);
+    }
+
+    #langToggleBtn {
+      background: var(--saffron);
+      color: #FFFFFF;
+      border-color: var(--saffron);
+    }
+
+    #themeToggleBtn {
+      background: var(--navy);
+      color: #FFFFFF;
+      border-color: var(--navy);
+    }
+
+    html[data-theme="dark"] #themeToggleBtn {
+      background: #FACC15;
+      color: #0B245B;
+      border-color: #FACC15;
+    }
+
+    #mobileNavBtn {
+      display: none;
+      background: var(--bg-surface-alt);
+      color: var(--text-primary);
+      border-color: var(--border-color);
+      border-radius: var(--radius-sm);
+      padding: 8px 12px;
+    }
+
+    nav.main-nav {
+      background: var(--navy);
+      color: #FFFFFF;
+    }
+
+    .nav-menu {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2px;
+      padding: 4px 0;
+    }
+
+    .nav-menu a {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 8px 10px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      border-radius: 6px;
+      color: #F1F5F9;
+      transition: background-color 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .nav-menu a:hover {
+      background: var(--saffron);
+      color: #FFFFFF;
+    }
+
+    /* ==========================================================================
+       4. HERO SECTION & STATUTORY STRIP
+       ========================================================================== */
+    .hero {
+      background: linear-gradient(135deg, #061538 0%, #0B245B 55%, #153B8E 100%);
+      color: #FFFFFF;
+      padding: 42px 0 48px;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 5px;
+      background: linear-gradient(90deg, var(--saffron) 0%, #FFFFFF 50%, var(--green) 100%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+      gap: 26px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(242, 101, 34, 0.22);
+      border: 1px solid rgba(242, 101, 34, 0.65);
+      color: #FED7AA;
+      padding: 5px 14px;
+      border-radius: 99px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .hero h2 {
+      font-size: clamp(1.5rem, 3.1vw, 2.3rem);
+      font-weight: 800;
+      line-height: 1.25;
+      margin-bottom: 14px;
+    }
+
+    .hero h2 span {
+      color: #FDBA74;
+    }
+
+    .hero-lead {
+      font-size: 0.98rem;
+      color: #E2E8F0;
+      margin-bottom: 22px;
+      max-width: 680px;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 11px;
+      margin-bottom: 22px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 11px 18px;
+      border-radius: var(--radius-sm);
+      font-weight: 700;
+      font-size: 0.92rem;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.15s ease, background-color 0.2s ease;
+      text-align: center;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-saffron {
+      background: var(--saffron);
+      color: #FFFFFF;
+      box-shadow: 0 4px 14px rgba(242, 101, 34, 0.35);
+    }
+
+    .btn-saffron:hover {
+      background: var(--saffron-hover);
+    }
+
+    .btn-green {
+      background: var(--green);
+      color: #FFFFFF;
+      box-shadow: 0 4px 14px rgba(19, 136, 8, 0.32);
+    }
+
+    .btn-green:hover {
+      background: var(--green-hover);
+    }
+
+    .btn-navy {
+      background: var(--navy);
+      color: #FFFFFF;
+    }
+
+    .btn-ghost-light {
+      background: rgba(255, 255, 255, 0.12);
+      color: #FFFFFF;
+      border: 1.5px solid rgba(255, 255, 255, 0.45);
+    }
+
+    .btn-ghost-light:hover {
+      background: #FFFFFF;
+      color: var(--navy);
+    }
+
+    .stats-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+      gap: 10px;
+    }
+
+    .stat-tile {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: var(--radius-md);
+      padding: 12px;
+      text-align: center;
+    }
+
+    .stat-tile strong {
+      display: block;
+      font-size: 1.4rem;
+      color: #FDBA74;
+      line-height: 1.2;
+    }
+
+    .stat-tile span {
+      font-size: 0.78rem;
+      color: #E2E8F0;
+    }
+
+    .hero-panel {
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+    }
+
+    .hero-panel h3 {
+      color: #FDBA74;
+      font-size: 1.06rem;
+      margin-bottom: 12px;
+    }
+
+    .hero-panel ul {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      font-size: 0.9rem;
+    }
+
+    .hero-panel li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      color: #F1F5F9;
+    }
+
+    .disclaimer-bar {
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border-color);
+      padding: 14px 0;
+    }
+
+    .disclaimer-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      background: var(--bg-surface-alt);
+      border-left: 4px solid var(--saffron);
+      padding: 12px 16px;
+      border-radius: var(--radius-sm);
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    /* ==========================================================================
+       5. SECTIONS, CARDS, GRIDS & TABLES
+       ========================================================================== */
+    section.section {
+      padding: 50px 0;
+    }
+
+    section.section.surface-alt {
+      background: var(--bg-surface);
+      border-top: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .sec-head {
+      text-align: center;
+      max-width: 780px;
+      margin: 0 auto 32px;
+    }
+
+    .sec-tag {
+      display: inline-block;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      font-size: 0.76rem;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 99px;
+      letter-spacing: 0.04em;
+      margin-bottom: 8px;
+    }
+
+    .sec-head h2 {
+      font-size: clamp(1.38rem, 2.5vw, 1.95rem);
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    html[data-theme="dark"] .sec-head h2 {
+      color: #FFFFFF;
+    }
+
+    .sec-head p {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .card h3 {
+      font-size: 1.1rem;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    html[data-theme="dark"] .card h3 {
+      color: #93C5FD;
+    }
+
+    .b-navy { border-top: 4px solid var(--navy); }
+    .b-saffron { border-top: 4px solid var(--saffron); }
+    .b-green { border-top: 4px solid var(--green); }
+
+    .cells-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .cell-pill {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-left: 4px solid var(--green);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      font-size: 0.89rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* ==========================================================================
+       6. TOOLS (FEE CALCULATOR & SAFETY AUDIT) + GO TABLE
+       ========================================================================== */
+    .form-panel {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      margin-bottom: 13px;
+    }
+
+    .field label {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--border-color);
+      background: var(--bg-body);
+      color: var(--text-primary);
+      font-size: 0.92rem;
+      font-family: inherit;
+      outline: none;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      border-color: var(--saffron);
+    }
+
+    .result-alert {
+      margin-top: 14px;
+      padding: 14px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-surface-alt);
+      border-left: 4px solid var(--navy);
+      font-size: 0.9rem;
+      display: none;
+    }
+
+    .result-alert.warn {
+      border-left-color: #DC2626;
+      background: rgba(220, 38, 38, 0.10);
+    }
+
+    .result-alert.ok {
+      border-left-color: #16A34A;
+      background: rgba(22, 163, 74, 0.10);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 12px;
+      background: var(--border-color);
+      border-radius: 99px;
+      overflow: hidden;
+      margin: 8px 0 12px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #DC2626, #F59E0B, #16A34A);
+      transition: width 0.3s ease;
+    }
+
+    .audit-checks {
+      display: grid;
+      gap: 7px;
+      margin-bottom: 14px;
+    }
+
+    .audit-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      padding: 8px 10px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-body);
+      border: 1px solid var(--border-color);
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+
+    .audit-row input[type="checkbox"] {
+      margin-top: 3px;
+      accent-color: var(--green);
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-color);
+    }
+
+    table.data-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--bg-surface);
+      font-size: 0.89rem;
+    }
+
+    table.data-table th,
+    table.data-table td {
+      padding: 11px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    table.data-table th {
+      background: var(--navy);
+      color: #FFFFFF;
+    }
+
+    /* ==========================================================================
+       7. SEARCHABLE & FILTERABLE LEGAL FAQ
+       ========================================================================== */
+    .faq-search-bar {
+      position: relative;
+      margin-bottom: 12px;
+    }
+
+    .faq-search-bar input {
+      width: 100%;
+      padding: 12px 16px 12px 42px;
+      border-radius: var(--radius-md);
+      border: 2px solid var(--border-color);
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      font-size: 0.95rem;
+      outline: none;
+    }
+
+    .faq-search-bar input:focus {
+      border-color: var(--saffron);
+    }
+
+    .faq-search-bar span {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .cat-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .cat-btn {
+      padding: 7px 14px;
+      border-radius: 99px;
+      border: 1.5px solid var(--border-color);
+      background: var(--bg-surface);
+      color: var(--text-secondary);
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .cat-btn.active {
+      background: var(--navy);
+      color: #FFFFFF;
+      border-color: var(--navy);
+    }
+
+    html[data-theme="dark"] .cat-btn.active {
+      background: var(--saffron);
+      border-color: var(--saffron);
+    }
+
+    .faq-stack {
+      display: grid;
+      gap: 11px;
+    }
+
+    .faq-box {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: none;
+      padding: 15px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+      color: var(--text-primary);
+      font-size: 0.96rem;
+      font-weight: 700;
+    }
+
+    .faq-badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      margin-bottom: 4px;
+    }
+
+    .faq-plus {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--saffron);
+      flex-shrink: 0;
+    }
+
+    .faq-body {
+      display: none;
+      padding: 12px 18px 16px;
+      border-top: 1px dashed var(--border-color);
+      color: var(--text-secondary);
+      font-size: 0.92rem;
+    }
+
+    .faq-box.open .faq-body {
+      display: block;
+    }
+
+    .faq-box.open .faq-plus {
+      transform: rotate(45deg);
+    }
+
+    /* ==========================================================================
+       8. TEMPLATES, DIGITAL MEMBER PASS & WHATSAPP QR POSTER
+       ========================================================================== */
+    .tpl-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .tpl-tab {
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--border-color);
+      background: var(--bg-surface-alt);
+      color: var(--text-primary);
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .tpl-tab.active {
+      background: var(--green);
+      color: #FFFFFF;
+      border-color: var(--green);
+    }
+
+    .tpl-box {
+      background: var(--bg-body);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      padding: 14px;
+      font-size: 0.85rem;
+      white-space: pre-wrap;
+      max-height: 280px;
+      overflow-y: auto;
+      margin-bottom: 12px;
+      color: var(--text-primary);
+    }
+
+    .member-pass {
+      margin-top: 18px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 2px solid var(--navy);
+      background: linear-gradient(135deg, #FFFFFF 0%, #EEF4FF 100%);
+      color: #0B245B;
+      box-shadow: var(--shadow-md);
+      display: none;
+    }
+
+    .member-pass-top {
+      background: linear-gradient(90deg, #0B245B 0%, #183B8B 100%);
+      color: #FFFFFF;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 4px solid #F26522;
+    }
+
+    .member-pass-mid {
+      padding: 15px 16px;
+      display: grid;
+      gap: 5px;
+      font-size: 0.88rem;
+    }
+
+    .member-pass-bot {
+      background: #138808;
+      color: #FFFFFF;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 6px 16px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .qr-poster-card {
+      background: linear-gradient(180deg, #25D366 0%, #128C7E 100%);
+      border-radius: var(--radius-lg);
+      padding: 26px 18px;
+      text-align: center;
+      color: #FFFFFF;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .qr-white-box {
+      background: #FFFFFF;
+      color: #111827;
+      border-radius: 18px;
+      padding: 20px 16px;
+      max-width: 330px;
+      margin: 0 auto 14px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    }
+
+    .qr-img-frame {
+      width: 210px;
+      height: 210px;
+      margin: 12px auto 4px;
+      padding: 8px;
+      border: 2px solid #E5E7EB;
+      border-radius: 12px;
+      background: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .coord-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .coord-box {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-top: 4px solid var(--saffron);
+      border-radius: var(--radius-md);
+      padding: 14px;
+    }
+
+    /* ==========================================================================
+       9. STUDENT ZONE (QUIZ + CANVAS MINI-GAME + CREATIVE CORNER)
+       ========================================================================== */
+    .zone-tabs {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .zone-btn {
+      padding: 10px 18px;
+      border-radius: 99px;
+      border: 2px solid var(--navy);
+      background: var(--bg-surface);
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+
+    html[data-theme="dark"] .zone-btn {
+      border-color: #60A5FA;
+      color: #93C5FD;
+    }
+
+    .zone-btn.active {
+      background: var(--navy);
+      color: #FFFFFF;
+    }
+
+    html[data-theme="dark"] .zone-btn.active {
+      background: var(--saffron);
+      border-color: var(--saffron);
+      color: #FFFFFF;
+    }
+
+    .quiz-card {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .quiz-opts {
+      display: grid;
+      gap: 9px;
+      margin: 14px 0;
+    }
+
+    .q-opt {
+      text-align: left;
+      padding: 11px 14px;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--border-color);
+      background: var(--bg-body);
+      color: var(--text-primary);
+      font-weight: 600;
+      font-size: 0.92rem;
+      cursor: pointer;
+    }
+
+    .q-opt.correct {
+      background: #DCFCE7;
+      border-color: #16A34A;
+      color: #14532D;
+    }
+
+    .q-opt.wrong {
+      background: #FEE2E2;
+      border-color: #DC2626;
+      color: #7F1D1D;
+    }
+
+    .game-box {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-md);
+      text-align: center;
+    }
+
+    .game-hud {
+      display: flex;
+      justify-content: space-around;
+      background: var(--navy);
+      color: #FFFFFF;
+      padding: 9px 12px;
+      border-radius: var(--radius-sm);
+      font-weight: 700;
+      font-size: 0.88rem;
+      margin-bottom: 10px;
+    }
+
+    .canvas-stage {
+      width: 100%;
+      height: 300px;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 2px solid var(--border-color);
+      background: linear-gradient(180deg, #DBEAFE 0%, #EFF6FF 75%, #16A34A 75%, #15803D 100%);
+      touch-action: none;
+    }
+
+    html[data-theme="dark"] .canvas-stage {
+      background: linear-gradient(180deg, #0F172A 0%, #1E293B 75%, #14532D 75%, #052E16 100%);
+    }
+
+    #busCanvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* ==========================================================================
+       10. RANKING BANNER, LEADERSHIP & FOOTER (SINGLE EMOJIS ONLY)
+       ========================================================================== */
+    .ranking-card {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+      color: #FFFFFF;
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .pillar-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .pillar-item {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: var(--radius-md);
+      padding: 15px;
+    }
+
+    .exec-card {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-left: 5px solid var(--navy);
+      border-radius: var(--radius-md);
+      padding: 18px;
+    }
+
+    .exec-badge {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--navy), var(--saffron));
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 1.2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    footer.site-footer {
+      background: #061538;
+      color: #E2E8F0;
+      padding-top: 42px;
+      border-top: 5px solid var(--saffron);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 26px;
+      padding-bottom: 30px;
+    }
+
+    .footer-col h4 {
+      color: #FDBA74;
+      font-size: 1.02rem;
+      margin-bottom: 12px;
+    }
+
+    .footer-list {
+      list-style: none;
+      display: grid;
+      gap: 9px;
+      font-size: 0.89rem;
+    }
+
+    .footer-list a,
+    .footer-list li {
+      color: #CBD5E1;
+      transition: color 0.2s ease;
+    }
+
+    .footer-list a:hover {
+      color: #FDBA74;
+    }
+
+    .footer-bottom {
+      background: #030C22;
+      padding: 15px 0;
+      font-size: 0.83rem;
+      color: #94A3B8;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .footer-bottom-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .wa-float {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 999;
+      background: #25D366;
+      color: #FFFFFF;
+      padding: 12px 18px;
+      border-radius: 99px;
+      font-weight: 800;
+      font-size: 0.9rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      box-shadow: 0 8px 22px rgba(37, 211, 102, 0.45);
+    }
+
+    .toast-banner {
+      position: fixed;
+      right: 18px;
+      bottom: 78px;
+      z-index: 1100;
+      background: var(--navy);
+      color: #FFFFFF;
+      border-left: 4px solid var(--green);
+      padding: 12px 16px;
+      border-radius: var(--radius-sm);
+      box-shadow: var(--shadow-lg);
+      font-size: 0.88rem;
+      font-weight: 600;
+      display: none;
+      max-width: 340px;
+    }
+
+    @media (max-width: 920px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+      #mobileNavBtn {
+        display: inline-flex;
+      }
+      nav.main-nav {
+        display: none;
+      }
+      nav.main-nav.open {
+        display: block;
+      }
+      .nav-menu {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 10px 0;
+      }
+    }
+
+    @media (max-width: 540px) {
+      .header-main {
+        flex-wrap: wrap;
+      }
+      .logo-box {
+        width: 46px;
+        height: 46px;
+      }
+      .header-actions {
+        width: 100%;
+        justify-content: flex-end;
+        padding-top: 6px;
+        border-top: 1px dashed var(--border-color);
+      }
+      .wa-float .wa-txt {
+        display: none;
+      }
+      .wa-float {
+        padding: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="tricolor-strip"></div>
+
+  <!-- Top Utility Contact Strip -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-group">
+        <span data-hi="📍 पंजीकृत कार्यालय: मोदीनगर, गाजियाबाद (उ.प्र.)" data-en="📍 Regd. Office: Modinagar, Ghaziabad (U.P.)">📍 पंजीकृत कार्यालय: मोदीनगर, गाजियाबाद (उ.प्र.)</span>
+        <a href="tel:+918126789334">📞 +91-8126789334</a>
+        <a href="mailto:upspainfo@gmail.com">📧 upspainfo@gmail.com</a>
+      </div>
+      <div class="top-bar-group">
+        <a href="https://www.facebook.com/upspainfo/" target="_blank" rel="noopener noreferrer">📘 Facebook: @upspainfo</a>
+        <a href="https://upspa.gt.tc" target="_blank" rel="noopener noreferrer">🌐 upspa.gt.tc</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header with Guaranteed Working Controls -->
+  <header class="site-header">
+    <div class="container header-main">
+      <a href="#home" class="brand-link">
+        <div class="logo-box">
+          <img src="logo.png" alt="UPSPA Logo" onerror="this.style.display='none'; document.getElementById('fallbackLogo').style.display='flex';" />
+          <div id="fallbackLogo">
+            <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-label="UPSPA Emblem">
+              <circle cx="60" cy="60" r="57" fill="#0B245B" stroke="#F26522" stroke-width="5"/>
+              <circle cx="60" cy="60" r="44" fill="#FFFFFF"/>
+              <path d="M26 54 Q60 44 60 62 Q60 44 94 54 L90 64 Q60 54 60 68 Q60 54 30 64 Z" fill="#0B245B"/>
+              <circle cx="44" cy="34" r="5" fill="#F26522"/>
+              <circle cx="60" cy="27" r="6" fill="#0B245B"/>
+              <circle cx="76" cy="34" r="5" fill="#138808"/>
+              <path d="M47 71 L62 69 L73 76 L67 84 L53 82 Z" fill="#F26522"/>
+              <text x="60" y="97" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="13" fill="#0B245B">UPSPA</text>
+            </svg>
+          </div>
+        </div>
+        <div class="brand-info">
+          <h1>
+            <span data-hi="उत्तर प्रदेश स्कूल पेरेंट्स एसोसिएशन" data-en="UTTAR PRADESH SCHOOL PARENTS ASSOCIATION">उत्तर प्रदेश स्कूल पेरेंट्स एसोसिएशन</span>
+            <span class="acronym-pill">UPSPA</span>
+          </h1>
+          <div class="brand-slogan" data-hi="सशक्त अभिभावक – श्रेष्ठ शिक्षा – उज्ज्वल भविष्य" data-en="Empowered Parents – Quality Education – Bright Future">सशक्त अभिभावक – श्रेष्ठ शिक्षा – उज्ज्वल भविष्य</div>
+        </div>
+      </a>
+
+      <div class="header-actions">
+        <button type="button" class="toggle-pill" id="langToggleBtn" aria-label="Switch Language">🌐 English</button>
+        <button type="button" class="toggle-pill" id="themeToggleBtn" aria-label="Toggle Theme">🌙 Dark</button>
+        <button type="button" class="toggle-pill" id="mobileNavBtn" aria-label="Menu">☰</button>
+      </div>
+    </div>
+
+    <nav class="main-nav" id="mainNav">
+      <div class="container">
+        <ul class="nav-menu">
+          <li><a href="#home" data-hi="🏠 मुख्य पृष्ठ" data-en="🏠 Home">🏠 मुख्य पृष्ठ</a></li>
+          <li><a href="#vision" data-hi="🎯 दृष्टि व प्रकोष्ठ" data-en="🎯 Vision & Cells">🎯 दृष्टि व प्रकोष्ठ</a></li>
+          <li><a href="#toolkit" data-hi="🧮 फीस व सुरक्षा टूल" data-en="🧮 Fee & Safety Tools">🧮 फीस व सुरक्षा टूल</a></li>
+          <li><a href="#orders" data-hi="📜 शासनादेश" data-en="📜 Govt. Orders">📜 शासनादेश</a></li>
+          <li><a href="#faq" data-hi="⚖️ अधिकार व FAQ" data-en="⚖️ Rights & FAQ">⚖️ अधिकार व FAQ</a></li>
+          <li><a href="#grievance" data-hi="📝 शिकायत व ड्राफ्ट" data-en="📝 Grievance & Drafts">📝 शिकायत व ड्राफ्ट</a></li>
+          <li><a href="#membership" data-hi="🤝 सदस्यता" data-en="🤝 Membership">🤝 सदस्यता</a></li>
+          <li><a href="#community" data-hi="📲 WhatsApp ग्रुप" data-en="📲 WhatsApp Group">📲 WhatsApp ग्रुप</a></li>
+          <li><a href="#student-zone" data-hi="🎮 छात्र ज़ोन" data-en="🎮 Student Zone">🎮 छात्र ज़ोन</a></li>
+          <li><a href="#leadership" data-hi="👥 संपर्क" data-en="👥 Contact">👥 संपर्क</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ========================================================================
+       HERO SECTION
+       ======================================================================== -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-badge" data-hi="🛡️ उत्तर प्रदेश के समस्त 75 जनपदों के अभिभावकों की सशक्त आवाज़" data-en="🛡️ Collective Voice of Parents Across All 75 Districts of Uttar Pradesh">🛡️ उत्तर प्रदेश के समस्त 75 जनपदों के अभिभावकों की सशक्त आवाज़</div>
+        <h2 data-hi="शिक्षा का अधिकार, <span>पारदर्शी शुल्क</span> और सुरक्षित विद्यालय हर बच्चे का हक है" data-en="Right to Education, <span>Transparent Fees</span> & Safe Schools Are Every Child's Right">शिक्षा का अधिकार, <span>पारदर्शी शुल्क</span> और सुरक्षित विद्यालय हर बच्चे का हक है</h2>
+        <p class="hero-lead" data-hi="उत्तर प्रदेश स्कूल पेरेंट्स एसोसिएशन (UPSPA) प्रदेश के सभी निजी एवं मान्यता प्राप्त विद्यालयों में उ.प्र. शुल्क विनियमन अधिनियम 2018, RTE अधिनियम 2009, POCSO 2012 एवं विद्यालय परिवहन सुरक्षा नियमों के प्रभावी अनुपालन हेतु समर्पित एक गैर-लाभकारी, गैर-राजनीतिक सामाजिक संस्था है।" data-en="Uttar Pradesh School Parents Association (UPSPA) is a non-profit, non-political social organization dedicated to the effective implementation of the UP Fee Regulation Act 2018, RTE Act 2009, POCSO 2012, and school safety norms across all schools in Uttar Pradesh.">
+          उत्तर प्रदेश स्कूल पेरेंट्स एसोसिएशन (UPSPA) प्रदेश के सभी निजी एवं मान्यता प्राप्त विद्यालयों में उ.प्र. शुल्क विनियमन अधिनियम 2018, RTE अधिनियम 2009, POCSO 2012 एवं विद्यालय परिवहन सुरक्षा नियमों के प्रभावी अनुपालन हेतु समर्पित एक गैर-लाभकारी, गैर-राजनीतिक सामाजिक संस्था है।
+        </p>
+
+        <div class="btn-row">
+          <a href="#grievance" class="btn btn-saffron" data-hi="📢 अपनी समस्या / शिकायत दर्ज करें" data-en="📢 Raise a Grievance">📢 अपनी समस्या / शिकायत दर्ज करें</a>
+          <a href="#toolkit" class="btn btn-green" data-hi="🧮 फीस वृद्धि व सुरक्षा जांचें" data-en="🧮 Check Fee Hike & Safety">🧮 फीस वृद्धि व सुरक्षा जांचें</a>
+          <a href="https://chat.whatsapp.com/KwzCUUuyjYGFDgX4VjnSqg?s=qt&p=a&iam=2" target="_blank" rel="noopener noreferrer" class="btn btn-ghost-light" data-hi="💬 WhatsApp ग्रुप से जुड़ें" data-en="💬 Join WhatsApp Group">💬 WhatsApp ग्रुप से जुड़ें</a>
+          <a href="#membership" class="btn btn-ghost-light" data-hi="🤝 UPSPA सदस्य बनें" data-en="🤝 Become a Member">🤝 UPSPA सदस्य बनें</a>
+        </div>
+
+        <div class="stats-strip">
+          <div class="stat-tile"><strong>75</strong><span data-hi="जनपद (समस्त उ.प्र.)" data-en="Districts (All UP)">जनपद (समस्त उ.प्र.)</span></div>
+          <div class="stat-tile"><strong>11</strong><span data-hi="विशेष कार्य प्रकोष्ठ" data-en="Specialized Cells">विशेष कार्य प्रकोष्ठ</span></div>
+          <div class="stat-tile"><strong>18+</strong><span data-hi="प्रमुख शिक्षा कानून" data-en="Core Education Laws">प्रमुख शिक्षा कानून</span></div>
+          <div class="stat-tile"><strong>100%</strong><span data-hi="गैर-लाभकारी संस्था" data-en="Non-Profit & Non-Political">गैर-लाभकारी संस्था</span></div>
+        </div>
+      </div>
+
+      <div class="hero-panel">
+        <h3 data-hi="📌 हमारे प्रमुख वैधानिक लक्ष्य" data-en="📌 Our Core Statutory Objectives">📌 हमारे प्रमुख वैधानिक लक्ष्य</h3>
+        <ul>
+          <li>✅ <span data-hi="UP Fee Act 2018: मनमानी फीस वृद्धि व किताब-यूनिफॉर्म की बाध्यता पर रोक।" data-en="UP Fee Act 2018: Curbing arbitrary fee hikes & forced book/uniform vendors.">UP Fee Act 2018: मनमानी फीस वृद्धि व किताब-यूनिफॉर्म की बाध्यता पर रोक।</span></li>
+          <li>✅ <span data-hi="RTE Act 2009: 25% निःशुल्क प्रवेश, TC न रोकना व मानसिक प्रताड़ना से सुरक्षा।" data-en="RTE Act 2009: 25% free admissions, zero TC withholding & child dignity.">RTE Act 2009: 25% निःशुल्क प्रवेश, TC न रोकना व मानसिक प्रताड़ना से सुरक्षा।</span></li>
+          <li>✅ <span data-hi="स्कूल सुरक्षा व परिवहन: सुरक्षित स्कूल बस, महिला अटेंडेंट, CCTV व POCSO।" data-en="School & Transport Safety: Safe school buses, female attendants, CCTV & POCSO.">स्कूल सुरक्षा व परिवहन: सुरक्षित स्कूल बस, महिला अटेंडेंट, CCTV व POCSO।</span></li>
+          <li>✅ <span data-hi="DFRC / DIOS / BSA प्रतिनिधित्व: तथ्यों के साथ सक्षम प्राधिकारियों के समक्ष पैरवी।" data-en="DFRC / DIOS / BSA Representation: Lawful representation before authorities.">DFRC / DIOS / BSA प्रतिनिधित्व: तथ्यों के साथ सक्षम प्राधिकारियों के समक्ष पैरवी।</span></li>
+          <li>✅ <span data-hi="गैर-मान्यता प्राप्त संचालन पर रोक: बिना बोर्ड मान्यता संचालित कक्षाओं पर कार्यवाही।" data-en="Stopping Unrecognized Classes: Reporting classes run without board affiliation.">गैर-मान्यता प्राप्त संचालन पर रोक: बिना बोर्ड मान्यता संचालित कक्षाओं पर कार्यवाही।</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Statutory Status Notice (MoA Section 8) -->
+  <div class="disclaimer-bar">
+    <div class="container">
+      <div class="disclaimer-card">
+        <span style="font-size:1.3rem;">ℹ️</span>
+        <div data-hi="वैधानिक स्थिति (ज्ञापन धारा-8): UPSPA एक गैर-लाभकारी, गैर-राजनीतिक एवं स्वैच्छिक अभिभावक संगठन है। संस्था स्वयं किसी सरकारी विभाग, न्यायालय या विद्यालय प्रशासन की शक्तियों का प्रयोग नहीं करती, बल्कि अभिभावकों को कानूनी जागरूकता, विधिक मार्गदर्शन तथा सक्षम प्राधिकारियों (DFRC, जिलाधिकारी, DIOS, BSA, बाल आयोग) के समक्ष विधि-सम्मत प्रतिनिधित्व प्रदान करती है।" data-en="Statutory Status (MoA Section 8): UPSPA is a non-profit, non-political voluntary parent organization. It does not exercise governmental, judicial, or administrative powers; rather, it empowers parents through legal awareness, guidance, and lawful representation before competent authorities (DFRC, District Magistrate, DIOS, BSA, and Child Commissions).">
+          वैधानिक स्थिति (ज्ञापन धारा-8): UPSPA एक गैर-लाभकारी, गैर-राजनीतिक एवं स्वैच्छिक अभिभावक संगठन है। संस्था स्वयं किसी सरकारी विभाग, न्यायालय या विद्यालय प्रशासन की शक्तियों का प्रयोग नहीं करती, बल्कि अभिभावकों को कानूनी जागरूकता, विधिक मार्गदर्शन तथा सक्षम प्राधिकारियों (DFRC, जिलाधिकारी, DIOS, BSA, बाल आयोग) के समक्ष विधि-सम्मत प्रतिनिधित्व प्रदान करती है।
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       VISION, MISSION, COMMITMENT & 11 SPECIALIZED CELLS
+       ======================================================================== -->
+  <section class="section" id="vision">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag" data-hi="संस्था का आधार" data-en="OUR FOUNDATION">संस्था का आधार</span>
+        <h2 data-hi="हमारी दृष्टि, मिशन और प्रतिबद्धता" data-en="Our Vision, Mission & Commitment">हमारी दृष्टि, मिशन और प्रतिबद्धता</h2>
+        <p data-hi="अभिभावकों, विद्यालयों और समाज के बीच पारदर्शी व रचनात्मक संवाद के माध्यम से श्रेष्ठ शिक्षा का निर्माण" data-en="Building a transparent, safe, and accountable school education ecosystem through constructive dialogue">अभिभावकों, विद्यालयों और समाज के बीच पारदर्शी व रचनात्मक संवाद के माध्यम से श्रेष्ठ शिक्षा का निर्माण</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card b-navy">
+          <div style="font-size:1.6rem;margin-bottom:10px;">👁️</div>
+          <h3 data-hi="हमारी दृष्टि (Our Vision)" data-en="Our Vision">हमारी दृष्टि (Our Vision)</h3>
+          <p data-hi="उत्तर प्रदेश में ऐसी विद्यालयी शिक्षा व्यवस्था के निर्माण में सहयोग करना जिसमें विद्यार्थियों के सर्वोत्तम हित को प्राथमिकता मिले, अभिभावकों की लोकतांत्रिक भागीदारी सुनिश्चित हो तथा शिक्षा की गुणवत्ता और शुल्क पारदर्शिता बनी रहे।" data-en="To contribute toward a school education system in Uttar Pradesh where students' best interests come first, democratic parent participation is ensured, and transparency in quality and fees is maintained.">उत्तर प्रदेश में ऐसी विद्यालयी शिक्षा व्यवस्था के निर्माण में सहयोग करना जिसमें विद्यार्थियों के सर्वोत्तम हित को प्राथमिकता मिले, अभिभावकों की लोकतांत्रिक भागीदारी सुनिश्चित हो तथा शिक्षा की गुणवत्ता और शुल्क पारदर्शिता बनी रहे।</p>
+        </div>
+
+        <div class="card b-saffron">
+          <div style="font-size:1.6rem;margin-bottom:10px;">🎯</div>
+          <h3 data-hi="हमारा मिशन (Our Mission)" data-en="Our Mission">हमारा मिशन (Our Mission)</h3>
+          <p data-hi="विद्यालयी शिक्षा से जुड़े कानूनों एवं शासनादेशों पर अभिभावकों को जागरूक करना, समस्याओं का तथ्यात्मक संकलन व शोध करना, उचित विधिक मार्गदर्शन देना तथा सक्षम वैधानिक प्राधिकारियों के समक्ष प्रभावी प्रतिनिधित्व करना।" data-en="To educate parents on school laws and government orders, conduct factual research, provide sound legal guidance, and represent collective parent issues before competent statutory authorities.">विद्यालयी शिक्षा से जुड़े कानूनों एवं शासनादेशों पर अभिभावकों को जागरूक करना, समस्याओं का तथ्यात्मक संकलन व शोध करना, उचित विधिक मार्गदर्शन देना तथा सक्षम वैधानिक प्राधिकारियों के समक्ष प्रभावी प्रतिनिधित्व करना।</p>
+        </div>
+
+        <div class="card b-green">
+          <div style="font-size:1.6rem;margin-bottom:10px;">🤝</div>
+          <h3 data-hi="हमारी प्रतिबद्धता (Our Commitment)" data-en="Our Commitment">हमारी प्रतिबद्धता (Our Commitment)</h3>
+          <p data-hi="हम प्रत्येक बच्चे के सुरक्षित, समावेशी और गरिमापूर्ण वातावरण में गुणवत्तापूर्ण शिक्षा प्राप्त करने के अधिकार के प्रति पूर्णतः प्रतिबद्ध हैं। संस्था किसी भी व्यक्तिगत लाभ या राजनीतिक एजेंडे से पूर्णतः मुक्त रहेगी।" data-en="We are fully committed to every child's right to quality education in a safe, inclusive, and dignified environment. The association operates strictly without personal profit or political affiliation.">हम प्रत्येक बच्चे के सुरक्षित, समावेशी और गरिमापूर्ण वातावरण में गुणवत्तापूर्ण शिक्षा प्राप्त करने के अधिकार के प्रति पूर्णतः प्रतिबद्ध हैं। संस्था किसी भी व्यक्तिगत लाभ या राजनीतिक एजेंडे से पूर्णतः मुक्त रहेगी।</p>
+        </div>
+      </div>
+
+      <div style="margin-top:40px;">
+        <div class="sec-head" style="margin-bottom:16px;">
+          <span class="sec-tag" data-hi="नियम-20 के अंतर्गत गठित" data-en="CONSTITUTED UNDER RULE-20">नियम-20 के अंतर्गत गठित</span>
+          <h2 style="font-size:1.45rem;" data-hi="संस्था के 11 विशेष कार्य प्रकोष्ठ (Specialized Cells)" data-en="11 Specialized Action Cells of UPSPA">संस्था के 11 विशेष कार्य प्रकोष्ठ (Specialized Cells)</h2>
+        </div>
+        <div class="cells-grid" id="cellsContainer"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       INTERACTIVE PARENT TOOLKIT: FEE CALCULATOR & SAFETY AUDIT
+       ======================================================================== -->
+  <section class="section surface-alt" id="toolkit">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag" data-hi="इंटरैक्टिव अभिभावक टूल्स" data-en="INTERACTIVE PARENT TOOLS">इंटरैक्टिव अभिभावक टूल्स</span>
+        <h2 data-hi="🧮 UP फीस वृद्धि कैलकुलेटर एवं स्कूल सुरक्षा ऑडिट" data-en="🧮 UP Fee Hike Calculator & School Safety Audit">🧮 UP फीस वृद्धि कैलकुलेटर एवं स्कूल सुरक्षा ऑडिट</h2>
+        <p data-hi="तुरंत जांचें कि आपके स्कूल की फीस वृद्धि UP शुल्क अधिनियम 2018 की वैध सीमा में है या नहीं, तथा स्कूल व बस सुरक्षा का स्कोर निकालें" data-en="Instantly check if your school's fee hike complies with the UP Fee Regulation Act 2018 and calculate your school & bus safety score">तुरंत जांचें कि आपके स्कूल की फीस वृद्धि UP शुल्क अधिनियम 2018 की वैध सीमा में है या नहीं, तथा स्कूल व बस सुरक्षा का स्कोर निकालें</p>
+      </div>
+
+      <div class="grid-2" style="align-items:start;">
+        <!-- Fee Hike Calculator -->
+        <div class="form-panel">
+          <h3 style="margin-bottom:6px;color:var(--navy);" data-hi="💰 UP शुल्क वृद्धि कैलकुलेटर (धारा-4)" data-en="💰 UP Fee Hike Calculator (Section 4)">💰 UP शुल्क वृद्धि कैलकुलेटर (धारा-4)</h3>
+          <p style="font-size:0.85rem;color:var(--text-secondary);margin-bottom:14px;" data-hi="अधिनियम के अनुसार वार्षिक फीस वृद्धि अधिकतम CPI (उपभोक्ता मूल्य सूचकांक) + 5% तक ही सीमित है।" data-en="Under the Act, annual fee increases are strictly capped at CPI (Consumer Price Index) + 5%.">
+            अधिनियम के अनुसार वार्षिक फीस वृद्धि अधिकतम CPI (उपभोक्ता मूल्य सूचकांक) + 5% तक ही सीमित है।
+          </p>
+
+          <div class="field">
+            <label for="prevAnnualFee" data-hi="पिछले सत्र की कुल वार्षिक फीस (₹) *" data-en="Last Academic Session Total Annual Fee (₹) *">पिछले सत्र की कुल वार्षिक फीस (₹) *</label>
+            <input type="number" id="prevAnnualFee" min="100" placeholder="उदा. 48000" />
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="newAnnualFee" data-hi="वर्तमान सत्र की मांगी गई फीस (₹) *" data-en="Current Session Demanded Fee (₹) *">वर्तमान सत्र की मांगी गई फीस (₹) *</label>
+              <input type="number" id="newAnnualFee" min="100" placeholder="उदा. 56000" />
+            </div>
+            <div class="field">
+              <label for="cpiRate" data-hi="नवीनतम CPI दर (%) (डिफ़ॉल्ट 5.5%)" data-en="Latest CPI Rate (%) (Default 5.5%)">नवीनतम CPI दर (%) (डिफ़ॉल्ट 5.5%)</label>
+              <input type="number" id="cpiRate" step="0.1" value="5.5" />
+            </div>
+          </div>
+
+          <button type="button" class="btn btn-saffron" id="calcFeeBtn" style="width:100%;" data-hi="📊 वैध फीस सीमा की गणना करें" data-en="📊 Calculate Lawful Fee Limit">📊 वैध फीस सीमा की गणना करें</button>
+
+          <div class="result-alert" id="feeCalcResult"></div>
+        </div>
+
+        <!-- 10-Point School & Bus Safety Audit -->
+        <div class="form-panel">
+          <h3 style="margin-bottom:6px;color:var(--navy);" data-hi="🛡️ स्कूल एवं बस सुरक्षा ऑडिट चेकलिस्ट" data-en="🛡️ School & Bus Safety Audit Checklist">🛡️ स्कूल एवं बस सुरक्षा ऑडिट चेकलिस्ट</h3>
+          <p style="font-size:0.85rem;color:var(--text-secondary);" data-hi="आपके विद्यालय व स्कूल बस में जो सुविधाएं उपलब्ध हैं, उन पर टिक लगाएं:" data-en="Tick the safety and compliance facilities available at your child's school & bus:">
+            आपके विद्यालय व स्कूल बस में जो सुविधाएं उपलब्ध हैं, उन पर टिक लगाएं:
+          </p>
+
+          <div style="margin-top:10px;display:flex;justify-content:space-between;font-weight:800;font-size:0.88rem;">
+            <span data-hi="सुरक्षा अनुपालन स्कोर:" data-en="Safety Compliance Score:">सुरक्षा अनुपालन स्कोर:</span>
+            <span id="safetyScoreText" style="color:var(--saffron);">0% (0 / 10)</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="safetyMeterFill"></div>
+          </div>
+
+          <div class="audit-checks" id="safetyAuditList"></div>
+
+          <button type="button" class="btn btn-green" id="sendAuditWaBtn" style="width:100%;" data-hi="📲 ऑडिट रिपोर्ट UPSPA WhatsApp पर भेजें" data-en="📲 Send Audit Report to UPSPA WhatsApp">📲 ऑडिट रिपोर्ट UPSPA WhatsApp पर भेजें</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       GOVERNMENT ORDERS (GO) & ACTS REFERENCE LIBRARY
+       ======================================================================== -->
+  <section class="section" id="orders">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag" data-hi="शासनादेश एवं विधिक संदर्भ" data-en="GOVERNMENT ORDERS & LEGAL REFERENCES">शासनादेश एवं विधिक संदर्भ</span>
+        <h2 data-hi="📜 प्रमुख शिक्षा कानून, शासनादेश (GO) एवं सुरक्षा परिपत्र" data-en="📜 Key Education Acts, Government Orders (GOs) & Safety Circulars">📜 प्रमुख शिक्षा कानून, शासनादेश (GO) एवं सुरक्षा परिपत्र</h2>
+        <p data-hi="अभिभावक अपने आवेदन पत्रों और DFRC/DIOS शिकायतों में इन अधिनियमों एवं आदेशों का सीधा संदर्भ दे सकते हैं" data-en="Parents can cite these statutory Acts and directives directly in their school complaints and DFRC/DIOS appeals">अभिभावक अपने आवेदन पत्रों और DFRC/DIOS शिकायतों में इन अधिनियमों एवं आदेशों का सीधा संदर्भ दे सकते हैं</p>
+      </div>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th data-hi="अधिनियम / शासनादेश" data-en="Act / Government Order">अधिनियम / शासनादेश</th>
+              <th data-hi="जारीकर्ता प्राधिकरण" data-en="Issuing Authority">जारीकर्ता प्राधिकरण</th>
+              <th data-hi="मुख्य प्रावधान (अभिभावक अधिकार)" data-en="Key Provision (Parent Rights)">मुख्य प्रावधान (अभिभावक अधिकार)</th>
+            </tr>
+          </thead>
+          <tbody id="goLibraryBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SEARCHABLE & CATEGORY-FILTERABLE LEGAL FAQ
+       ======================================================================== -->
+  <section class="section surface-alt" id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag" data-hi="कानूनी ज्ञानकोश (अनुसूची-1 आधारित)" data-en="LEGAL KNOWLEDGE BASE (SCHEDULE-1)">कानूनी ज्ञानकोश (अनुसूची-1 आधारित)</span>
+        <h2 data-hi="⚖️ शिक्षा कानून, अभिभावक अधिकार एवं विस्तृत FAQ" data-en="⚖️ Education Acts, Parent Rights & Detailed FAQ">⚖️ शिक्षा कानून, अभिभावक अधिकार एवं विस्तृत FAQ</h2>
+        <p data-hi="UP शुल्क विनियमन अधिनियम 2018, RTE 2009, POCSO 2012, स्कूल बस सुरक्षा, दिव्यांगजन अधिकार व RTI 2005 के सभी नियम व उनके प्रामाणिक उत्तर" data-en="Complete rules and verified answers covering UP Fee Regulation Act 2018, RTE Act 2009, POCSO 2012, School Bus Safety, RPWD Act & RTI 2005">UP शुल्क विनियमन अधिनियम 2018, RTE 2009, POCSO 2012, स्कूल बस सुरक्षा, दिव्यांगजन अधिकार व RTI 2005 के सभी नियम व उनके प्रामाणिक उत्तर</p>
+      </div>
+
+      <div class="faq-search-bar">
+        <span>🔍</span>
+        <input type="text" id="faqSearchInput" placeholder="अपना प्रश्न या विषय खोजें (जैसे: फीस वृद्धि, किताब, TC, RTE, स्कूल बस, RTI)..." />
+      </div>
+
+      <div class="cat-pills" id="faqCatPills">
+        <button type="button" class="cat-btn active" data-cat="all" data-hi="📚 सभी कानून (All)" data-en="📚 All Acts">📚 सभी कानून (All)</button>
+        <button type="button" class="cat-btn" data-cat="fee" data-hi="💰 UP Fee Act 2018" data-en="💰 UP Fee Act 2018">💰 UP Fee Act 2018</button>
+        <button type="button" class="cat-btn" data-cat="rte" data-hi="🎓 RTE Act 2009" data-en="🎓 RTE Act 2009">🎓 RTE Act 2009</button>
+        <button type="button" class="cat-btn" data-cat="safety" data-hi="🛡️ POCSO व बाल सुरक्षा" data-en="🛡️ POCSO & Child Safety">🛡️ POCSO व बाल सुरक्षा</button>
+        <button type="button" class="cat-btn" data-cat="transport" data-hi="🚌 परिवहन व सड़क सुरक्षा" data-en="🚌 Transport & Road Safety">🚌 परिवहन व सड़क सुरक्षा</button>
+        <button type="button" class="cat-btn" data-cat="other" data-hi="♿ दिव्यांग, भोजन व RTI" data-en="♿ Divyang, Food & RTI">♿ दिव्यांग, भोजन व RTI</button>
+      </div>
+
+      <div class="faq-stack" id="faqListContainer"></div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       GRIEVANCE REDRESSAL & READY-TO-USE APPLICATION TEMPLATES
+       ======================================================================== -->
+  <section class="section" id="grievance">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag" data-hi="शिकायत एवं सहायता प्रकोष्ठ" data-en="GRIEVANCE & HELP DESK">शिकायत एवं सहायता प्रकोष्ठ</span>
+        <h2 data-hi="📝 अभिभावक शिकायत दर्ज करें एवं आवेदन ड्राफ्ट प्राप्त करें" data-en="📝 Submit Parent Grievance & Copy Legal Drafts">📝 अभिभावक शिकायत दर्ज करें एवं आवेदन ड्राफ्ट प्राप्त करें</h2>
+        <p data-hi="वैधानिक प्रक्रिया के अनुसार अपनी समस्या सीधे UPSPA के आधिकारिक WhatsApp (+91-8126789334) पर भेजें या तैयार पत्र प्रारूप कॉपी करें" data-en="Send your documented issue directly to UPSPA WhatsApp (+91-8126789334) or copy ready-to-use legal letters">वैधानिक प्रक्रिया के अनुसार अपनी समस्या सीधे UPSPA के आधिकारिक WhatsApp (+91-8126789334) पर भेजें या तैयार पत्र प्रारूप कॉपी करें</p>
+      </div>
+
+      <div class="grid-2" style="align-items:start;">
+        <!-- Grievance Form -->
+        <div class="form-panel">
+          <h3 style="margin-bottom:12px;color:var(--navy);" data-hi="📢 ऑनलाइन शिकायत / सहायता फॉर्म" data-en="📢 Online Grievance / Help Form">📢 ऑनलाइन शिकायत / सहायता फॉर्म</h3>
+          <form id="grievanceForm">
+            <div class="form-row">
+              <div class="field">
+                <label for="gName" data-hi="अभिभावक का पूरा नाम *" data-en="Parent's Full Name *">अभिभावक का पूरा नाम *</label>
+                <input type="text" id="gName" required placeholder="उदा. राजेश शर्मा" />
+              </div>
+              <div class="field">
+                <label for="gPhone" data-hi="मोबाइल / WhatsApp नंबर *" data-en="Mobile / WhatsApp Number *">मोबाइल / WhatsApp नंबर *</label>
+                <input type="tel" id="gPhone" required placeholder="10 अंकों का नंबर" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="gDistrict" data-hi="जनपद (District) *" data-en="District (UP) *">जनपद (District) *</label>
+                <select id="gDistrict" required></select>
+              </div>
+              <div class="field">
+                <label for="gBoard" data-hi="शिक्षा बोर्ड (Board) *" data-en="Education Board *">शिक्षा बोर्ड (Board) *</label>
+                <select id="gBoard" required>
+                  <option value="CBSE">CBSE</option>
+                  <option value="UP Board">UP Board (माध्यमिक / बेसिक)</option>
+                  <option value="CISCE / ICSE">CISCE / ICSE</option>
+                  <option value="IB / IGCSE">IB / IGCSE</option>
+                  <option value="Other">अन्य / गैर-मान्यता प्राप्त</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="gSchool" data-hi="विद्यालय का नाम व पता *" data-en="School Name & Location *">विद्यालय का नाम व पता *</label>
+                <input type="text" id="gSchool" required placeholder="स्कूल का नाम व शहर" />
+              </div>
+              <div class="field">
+                <label for="gIssue" data-hi="समस्या की श्रेणी *" data-en="Issue Category *">समस्या की श्रेणी *</label>
+                <select id="gIssue" required>
+                  <option value="मनमानी फीस वृद्धि (UP Fee Act 2018)">मनमानी फीस वृद्धि (UP Fee Act 2018)</option>
+                  <option value="किताब, कॉपी या यूनिफॉर्म की बाध्यता">किताब, कॉपी या यूनिफॉर्म दुकान की बाध्यता</option>
+                  <option value="TC रोकना / परीक्षा से रोकना / उत्पीड़न">TC रोकना / परीक्षा से रोकना / मानसिक उत्पीड़न</option>
+                  <option value="RTE 25% निःशुल्क प्रवेश विवाद">RTE 25% निःशुल्क प्रवेश विवाद</option>
+                  <option value="स्कूल बस / परिवहन सुरक्षा उल्लंघन">स्कूल बस / वैन सुरक्षा मानकों का उल्लंघन</option>
+                  <option value="बाल सुरक्षा / POCSO / बुलिंग">बाल सुरक्षा / बुलिंग / परिसर सुरक्षा</option>
+                  <option value="बिना बोर्ड मान्यता कक्षाओं का संचालन">बिना बोर्ड मान्यता कक्षाओं का संचालन</option>
+                  <option value="अन्य शैक्षिक समस्या">अन्य शैक्षिक समस्या</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="gDesc" data-hi="समस्या का संक्षिप्त विवरण एवं स्कूल को दिए आवेदन की स्थिति *" data-en="Brief Description & Whether Written Complaint Was Given to School *">समस्या का संक्षिप्त विवरण एवं स्कूल को दिए आवेदन की स्थिति *</label>
+              <textarea id="gDesc" rows="3" required placeholder="कृपया तथ्य, कक्षा, शुल्क विवरण और स्कूल को दिए आवेदन की तिथि लिखें..."></textarea>
+            </div>
+
+            <label style="display:flex;align-items:flex-start;gap:8px;font-size:0.84rem;color:var(--text-secondary);margin-bottom:14px;cursor:pointer;">
+              <input type="checkbox" required style="margin-top:4px;accent-color:var(--green);" />
+              <span data-hi="मैं घोषणा करता/करती हूँ कि दी गई जानकारी सत्य व तथ्यों पर आधारित है तथा मैं गोपनीयता व वैधानिक मार्गदर्शन हेतु इसे UPSPA के साथ साझा कर रहा/रही हूँ।" data-en="I declare that the information provided is true and factual, and I am sharing it with UPSPA for confidential guidance and lawful assistance.">मैं घोषणा करता/करती हूँ कि दी गई जानकारी सत्य व तथ्यों पर आधारित है तथा मैं गोपनीयता व वैधानिक मार्गदर्शन हेतु इसे UPSPA के साथ साझा कर रहा/रही हूँ।</span>
+            </label>
+
+            <div style="display:flex;flex-wrap:wrap;gap:10px;">
+              <button type="submit" class="btn btn-green" style="flex:1;" data-hi="📲 WhatsApp पर शिकायत भेजें (+91-8126789334)" data-en="📲 Send Grievance on WhatsApp (+91-8126789334)">📲 WhatsApp पर शिकायत भेजें (+91-8126789334)</button>
+              <button type="button" id="gEmailBtn" class="btn btn-saffron" data-hi="📧 Email से भेजें" data-en="📧 Send via Email">📧 Email से भेजें</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Ready-to-Use Legal Drafts -->
+        <div class="form-panel">
+          <h3 style="margin-bottom:8px;color:var(--navy);" data-hi="📄 तैयार आवेदन पत्र प्रारूप (One-Click Copy)" data-en="📄 Ready-to-Use Application Templates (One-Click Copy)">📄 तैयार आवेदन पत्र प्रारूप (One-Click Copy)</h3>
+          <p style="font-size:0.85rem;color:var(--text-secondary);margin-bottom:12px;" data-hi="अपनी आवश्यकता अनुसार प्रारूप चुनें, कॉपी करें और अपने विवरण भरकर संबंधित प्राधिकारी को दें:" data-en="Select a template, copy it, fill in your school details, and submit to the concerned authority:">अपनी आवश्यकता अनुसार प्रारूप चुनें, कॉपी करें और अपने विवरण भरकर संबंधित प्राधिकारी को दें:</p>
+
+          <div class="tpl-tabs">
+            <button type="button" class="tpl-tab active" data-tpl="principal" data-hi="1. प्रधानाचार्य को शिकायत" data-en="1. Complaint to Principal">1. प्रधानाचार्य को शिकायत</button>
+            <button type="button" class="tpl-tab" data-tpl="dfrc" data-hi="2. DM / DFRC / DIOS अपील" data-en="2. DM / DFRC / DIOS Appeal">2. DM / DFRC / DIOS अपील</button>
+            <button type="button" class="tpl-tab" data-tpl="rti" data-hi="3. RTI सूचना आवेदन" data-en="3. RTI Application">3. RTI सूचना आवेदन</button>
+          </div>
+
+          <div class="tpl-box" id="tplPreviewBox"></div>
+
+          <button type="button" class="btn btn-saffron" id="copyTplBtn" style="width:100%;" data-hi="📋 आवेदन प्रारूप कॉपी करें (Copy Draft)" data-en="📋 Copy Application Draft">📋 आवेदन प्रारूप कॉपी करें (Copy Draft)</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       ONLINE MEMBERSHIP + INSTANT DIGITAL PASS + DISTRICT COORDINATORS
+       ======================================================================== -->
+  <section class="section surface-alt" id="membership">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag" data-hi="संगठन से जुड़ें (नियम 1 से 4)" data-en="JOIN THE MOVEMENT (RULES 1 - 4)">संगठन से जुड़ें (नियम 1 से 4)</span>
+        <h2 data-hi="🤝 UPSPA ऑनलाइन सदस्यता एवं जिला संयोजक आवेदन" data-en="🤝 UPSPA Online Membership & District Coordinator Application">🤝 UPSPA ऑनलाइन सदस्यता एवं जिला संयोजक आवेदन</h2>
+        <p data-hi="उत्तर प्रदेश के किसी भी विद्यालय में अध्ययनरत छात्र/छात्रा के माता-पिता या कानूनी अभिभावक संस्था की सदस्यता ले सकते हैं" data-en="Any parent or legal guardian of a student studying in a school in Uttar Pradesh is eligible to join">उत्तर प्रदेश के किसी भी विद्यालय में अध्ययनरत छात्र/छात्रा के माता-पिता या कानूनी अभिभावक संस्था की सदस्यता ले सकते हैं</p>
+      </div>
+
+      <div class="grid-2" style="align-items:start;">
+        <div class="card">
+          <h3 data-hi="📜 सदस्यता की पात्रता एवं शुल्क (नियम 2-4)" data-en="📜 Membership Eligibility & Fee (Rules 2-4)">📜 सदस्यता की पात्रता एवं शुल्क (नियम 2-4)</h3>
+          <ul style="margin:12px 0 16px 18px;display:grid;gap:8px;font-size:0.92rem;color:var(--text-secondary);">
+            <li data-hi="नागरिकता व आयु: आवेदक भारत का नागरिक हो तथा न्यूनतम 21 वर्ष की आयु पूरी कर चुका हो।" data-en="Citizenship & Age: Must be a citizen of India and at least 21 years of age.">नागरिकता व आयु: आवेदक भारत का नागरिक हो तथा न्यूनतम 21 वर्ष की आयु पूरी कर चुका हो।</li>
+            <li data-hi="अभिभावक होना अनिवार्य: आवेदक उत्तर प्रदेश के किसी भी विद्यालय में पढ़ रहे छात्र/छात्रा का माता-पिता या वैधानिक अभिभावक हो।" data-en="Parent/Guardian Status: Must be the parent or legal guardian of a student studying in any school in Uttar Pradesh.">अभिभावक होना अनिवार्य: आवेदक उत्तर प्रदेश के किसी भी विद्यालय में पढ़ रहे छात्र/छात्रा का माता-पिता या वैधानिक अभिभावक हो।</li>
+            <li data-hi="हितों का टकराव नहीं: आवेदक किसी विद्यालय के स्वामित्व या प्रबंधन तंत्र से प्रत्यक्ष रूप से जुड़ा न हो।" data-en="No Conflict of Interest: Must not be directly associated with the ownership or management of any school.">हितों का टकराव नहीं: आवेदक किसी विद्यालय के स्वामित्व या प्रबंधन तंत्र से प्रत्यक्ष रूप से जुड़ा न हो।</li>
+            <li data-hi="सामान्य एवं आजीवन सदस्यता शुल्क: ₹101 मात्र" data-en="General & Lifetime Membership Fee: ₹101 only">सामान्य एवं आजीवन सदस्यता शुल्क: ₹101 मात्र</li>
+            <li data-hi="संस्थापक / विशेष सहयोग सदस्यता शुल्क: ₹501 मात्र" data-en="Founder / Patron Membership Fee: ₹501 only">संस्थापक / विशेष सहयोग सदस्यता शुल्क: ₹501 मात्र</li>
+          </ul>
+          <div style="background:var(--bg-surface-alt);padding:14px;border-radius:var(--radius-sm);border-left:4px solid var(--green);font-size:0.86rem;">
+            <strong data-hi="🚩 जिला इकाई समन्वयक (District Coordinator) अवसर:" data-en="🚩 District Unit Coordinator Opportunity:">🚩 जिला इकाई समन्वयक (District Coordinator) अवसर:</strong>
+            <p style="margin-top:4px;color:var(--text-secondary);" data-hi="नियम-21 के अंतर्गत प्रदेश के सभी जनपदों में जिला इकाइयों का गठन किया जा रहा है। सक्रिय अभिभावक अपने जनपद में UPSPA के प्रतिनिधि के रूप में जुड़ने हेतु फॉर्म में विकल्प चुन सकते हैं।" data-en="Under Rule-21, district units are being formed across all 75 districts of UP. Active parents can apply to serve as District Coordinators via this form.">नियम-21 के अंतर्गत प्रदेश के सभी जनपदों में जिला इकाइयों का गठन किया जा रहा है। सक्रिय अभिभावक अपने जनपद में UPSPA के प्रतिनिधि के रूप में जुड़ने हेतु फॉर्म में विकल्प चुन सकते हैं।</p>
+          </div>
+        </div>
+
+        <div class="form-panel">
+          <h3 style="margin-bottom:12px;color:var(--navy);" data-hi="🤝 सदस्यता आवेदन पत्र" data-en="🤝 Membership Application Form">🤝 सदस्यता आवेदन पत्र</h3>
+          <form id="membershipForm">
+            <div class="form-row">
+              <div class="field">
+                <label for="mName" data-hi="आवेदक का पूरा नाम *" data-en="Applicant's Full Name *">आवेदक का पूरा नाम *</label>
+                <input type="text" id="mName" required placeholder="पूरा नाम लिखें" />
+              </div>
+              <div class="field">
+                <label for="mFather" data-hi="पिता / पति का नाम *" data-en="Father's / Husband's Name *">पिता / पति का नाम *</label>
+                <input type="text" id="mFather" required placeholder="पिता या पति का नाम" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="mAge" data-hi="आयु (न्यूनतम 21 वर्ष) *" data-en="Age (Minimum 21 Years) *">आयु (न्यूनतम 21 वर्ष) *</label>
+                <input type="number" id="mAge" min="21" max="100" required placeholder="उदा. 36" />
+              </div>
+              <div class="field">
+                <label for="mPhone" data-hi="मोबाइल / WhatsApp नंबर *" data-en="Mobile / WhatsApp Number *">मोबाइल / WhatsApp नंबर *</label>
+                <input type="tel" id="mPhone" required placeholder="10 अंकों का नंबर" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="mOcc" data-hi="व्यवसाय (Occupation) *" data-en="Occupation *">व्यवसाय (Occupation) *</label>
+                <input type="text" id="mOcc" required placeholder="उदा. निजी सेवा / व्यवसाय" />
+              </div>
+              <div class="field">
+                <label for="mDistrict" data-hi="जनपद (District) *" data-en="District *">जनपद (District) *</label>
+                <select id="mDistrict" required></select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="mType" data-hi="सदस्यता श्रेणी *" data-en="Membership Category *">सदस्यता श्रेणी *</label>
+                <select id="mType" required>
+                  <option value="सामान्य एवं आजीवन सदस्यता (₹101)">सामान्य एवं आजीवन सदस्यता (₹101)</option>
+                  <option value="संस्थापक / सहयोगी सदस्यता (₹501)">संस्थापक / सहयोगी सदस्यता (₹501)</option>
+                  <option value="जिला इकाई संयोजक हेतु इच्छुक (₹101/₹501)">जिला इकाई संयोजक (District Coordinator)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="mChildSchool" data-hi="बच्चे का विद्यालय व कक्षा *" data-en="Child's School & Class *">बच्चे का विद्यालय व कक्षा *</label>
+                <input type="text" id="mChildSchool" required placeholder="स्कूल का नाम व कक्षा" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="mAddress" data-hi="पूरा आवासीय पता *" data-en="Full Residential Address *">पूरा आवासीय पता *</label>
+              <input type="text" id="mAddress" required placeholder="मकान नं., मोहल्ला/ग्राम, शहर, पिन कोड" />
+            </div>
+
+            <label style="display:flex;align-items:flex-start;gap:8px;font-size:0.84rem;color:var(--text-secondary);margin-bottom:8px;cursor:pointer;">
+              <input type="checkbox" required style="margin-top:4px;accent-color:var(--green);" />
+              <span data-hi="मैं भारत का नागरिक हूँ, मेरी आयु 21 वर्ष से अधिक है तथा मैं उत्तर प्रदेश के विद्यालय में अध्ययनरत विद्यार्थी का अभिभावक हूँ।" data-en="I am an Indian citizen, aged 21+, and the parent/legal guardian of a student studying in a school in Uttar Pradesh.">मैं भारत का नागरिक हूँ, मेरी आयु 21 वर्ष से अधिक है तथा मैं उत्तर प्रदेश के विद्यालय में अध्ययनरत विद्यार्थी का अभिभावक हूँ।</span>
+            </label>
+            <label style="display:flex;align-items:flex-start;gap:8px;font-size:0.84rem;color:var(--text-secondary);margin-bottom:14px;cursor:pointer;">
+              <input type="checkbox" required style="margin-top:4px;accent-color:var(--green);" />
+              <span data-hi="मैं किसी भी विद्यालय के मालिकों या प्रबंधन तंत्र से प्रत्यक्ष रूप से जुड़ा नहीं हूँ तथा UPSPA के संविधान व नियमों का पालन करूँगा।" data-en="I am not directly associated with any school owner or management and agree to abide by UPSPA's constitution and rules.">मैं किसी भी विद्यालय के मालिकों या प्रबंधन तंत्र से प्रत्यक्ष रूप से जुड़ा नहीं हूँ तथा UPSPA के संविधान व नियमों का पालन करूँगा।</span>
+            </label>
+
+            <button type="submit" class="btn btn-green" style="width:100%;" data-hi="📲 WhatsApp पर सदस्यता आवेदन भेजें (+91-8126789334)" data-en="📲 Submit Membership on WhatsApp (+91-8126789334)">📲 WhatsApp पर सदस्यता आवेदन भेजें (+91-8126789334)</button>
+          </form>
+
+          <!-- Instant Digital Membership Card Preview -->
+          <div class="member-pass" id="digitalIdCard">
+            <div class="member-pass-top">
+              <div>
+                <div style="font-size:0.7rem;opacity:0.9;">UTTAR PRADESH SCHOOL PARENTS ASSOCIATION</div>
+                <strong style="font-size:0.98rem;">UPSPA DIGITAL MEMBER PASS</strong>
+              </div>
+              <span style="background:#F26522;padding:3px 9px;border-radius:99px;font-size:0.7rem;font-weight:800;">PROVISIONAL</span>
+            </div>
+            <div class="member-pass-mid">
+              <div><strong>नाम / Name:</strong> <span id="cardMemberName">-</span></div>
+              <div><strong>जनपद / District:</strong> <span id="cardMemberDist">-</span></div>
+              <div><strong>श्रेणी / Category:</strong> <span id="cardMemberType">-</span></div>
+              <div><strong>सदस्य ID / Ref:</strong> <span id="cardMemberId">-</span></div>
+            </div>
+            <div class="member-pass-bot">
+              <span>सशक्त अभिभावक – श्रेष्ठ शिक्षा – उज्ज्वल भविष्य</span>
+              <span>upspa.gt.tc</span>
+            </div>
+            <div style="padding:10px 14px;background:#F0FDF4;border-top:1px solid #BBF7D0;display:flex;flex-wrap:wrap;gap:8px;">
+              <a href="https://chat.whatsapp.com/KwzCUUuyjYGFDgX4VjnSqg?s=qt&p=a&iam=2" target="_blank" rel="noopener noreferrer" class="btn btn-green" style="flex:1;padding:8px 12px;font-size:0.84rem;" data-hi="💬 WhatsApp ग्रुप जॉइन करें" data-en="💬 Join WhatsApp Group">💬 WhatsApp ग्रुप जॉइन करें</a>
+              <button type="button" onclick="window.print()" class="btn btn-navy" style="padding:8px 12px;font-size:0.84rem;" data-hi="🖨️ पास प्रिंट करें" data-en="🖨️ Print Pass">🖨️ पास प्रिंट करें</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- District Coordinators Directory -->
+      <div style="margin-top:42px;">
+        <div class="sec-head" style="margin-bottom:16px;">
+          <span class="sec-tag" data-hi="जनपदवार संगठन विस्तार (नियम-21)" data-en="DISTRICT-WISE EXPANSION (RULE-21)">जनपदवार संगठन विस्तार (नियम-21)</span>
+          <h2 style="font-size:1.45rem;" data-hi="🚩 प्रमुख जनपद समन्वयक एवं सक्रिय इकाइयाँ" data-en="🚩 Key District Coordinators & Active Units">🚩 प्रमुख जनपद समन्वयक एवं सक्रिय इकाइयाँ</h2>
+          <p data-hi="अपने जनपद में UPSPA इकाई का नेतृत्व करने के लिए नीचे क्लिक करें" data-en="Click below to apply as a District Coordinator for your district in Uttar Pradesh">अपने जनपद में UPSPA इकाई का नेतृत्व करने के लिए नीचे क्लिक करें</p>
+        </div>
+        <div class="coord-grid" id="districtCoordGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       OFFICIAL WHATSAPP GROUP QR CODE & AWARENESS POSTER
+       ======================================================================== -->
+  <section class="section" id="community">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag" data-hi="जन-आंदोलन से जुड़ें" data-en="JOIN THE MOVEMENT">जन-आंदोलन से जुड़ें</span>
+        <h2 data-hi="📲 आधिकारिक WhatsApp ग्रुप QR कोड एवं जागरूकता पोस्टर" data-en="📲 Official WhatsApp Group QR Code & Awareness Poster">📲 आधिकारिक WhatsApp ग्रुप QR कोड एवं जागरूकता पोस्टर</h2>
+        <p data-hi="QR कोड स्कैन कर सीधे UPSPA के आधिकारिक WhatsApp समूह से जुड़ें और अपनी सोसायटी/विद्यालय के अभिभावकों के साथ साझा करें" data-en="Scan the QR code to join UPSPA's official WhatsApp group and share this poster with parents in your society or school">QR कोड स्कैन कर सीधे UPSPA के आधिकारिक WhatsApp समूह से जुड़ें और अपनी सोसायटी/विद्यालय के अभिभावकों के साथ साझा करें</p>
+      </div>
+
+      <div class="grid-2" style="align-items:center;">
+        <div class="qr-poster-card">
+          <div class="qr-white-box">
+            <h3 style="font-size:1.05rem;font-weight:800;color:#0B245B;line-height:1.3;">Uttar Pradesh School Parents Association (UPSPA)</h3>
+            <div style="font-size:0.82rem;color:#6B7280;margin-top:2px;">Official WhatsApp Group</div>
+
+            <div class="qr-img-frame">
+              <img src="whatsapp-qr.jpeg" alt="UPSPA WhatsApp Group QR Code" style="width:100%;height:100%;object-fit:contain;" onerror="this.style.display='none'; document.getElementById('qrFallbackMsg').style.display='flex';" />
+              <div id="qrFallbackMsg" style="display:none;flex-direction:column;align-items:center;justify-content:center;padding:10px;text-align:center;color:#0B245B;font-size:0.8rem;font-weight:700;">
+                <span style="font-size:2rem;margin-bottom:6px;">📲</span>
+                <span data-hi="QR कोड इमेज (whatsapp-qr.jpeg) अपलोड न होने पर भी नीचे दिए बटन से सीधे WhatsApp ग्रुप जॉइन करें" data-en="Tap the button below to join the UPSPA WhatsApp Group directly">QR कोड इमेज (whatsapp-qr.jpeg) अपलोड न होने पर भी नीचे दिए बटन से सीधे WhatsApp ग्रुप जॉइन करें</span>
+              </div>
+            </div>
+          </div>
+
+          <p style="font-size:0.89rem;font-weight:600;max-width:340px;margin:0 auto 14px;" data-hi="इस ग्रुप से जुड़ने के लिए WhatsApp कैमरे से यह QR कोड स्कैन करें या नीचे दिए बटन से सीधे जुड़ें" data-en="Scan this QR code using the WhatsApp camera to join this group or tap below">
+            इस ग्रुप से जुड़ने के लिए WhatsApp कैमरे से यह QR कोड स्कैन करें या नीचे दिए बटन से सीधे जुड़ें
+          </p>
+
+          <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:9px;">
+            <a href="https://chat.whatsapp.com/KwzCUUuyjYGFDgX4VjnSqg?s=qt&p=a&iam=2" target="_blank" rel="noopener noreferrer" class="btn" style="background:#FFFFFF;color:#0B245B;" data-hi="💬 सीधे WhatsApp ग्रुप जॉइन करें" data-en="💬 Join WhatsApp Group Directly">💬 सीधे WhatsApp ग्रुप जॉइन करें</a>
+            <button type="button" class="btn btn-saffron" id="copyWaLinkBtn" data-hi="📋 ग्रुप लिंक कॉपी करें" data-en="📋 Copy Group Link">📋 ग्रुप लिंक कॉपी करें</button>
+            <button type="button" class="btn btn-navy" onclick="window.print()" data-hi="🖨️ पोस्टर प्रिंट करें" data-en="🖨️ Print Poster">🖨️ पोस्टर प्रिंट करें</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="sec-tag">📘 facebook.com/upspainfo</span>
+          <h3 style="margin-top:6px;" data-hi="आधिकारिक सोशल मीडिया व अभियान अपडेट्स" data-en="Official Social Media & Campaign Updates">आधिकारिक सोशल मीडिया व अभियान अपडेट्स</h3>
+          <p style="font-size:0.9rem;color:var(--text-secondary);margin-bottom:14px;" data-hi="उत्तर प्रदेश के विभिन्न जनपदों में हो रही अभिभावक बैठकों, जिला प्रशासन को सौंपे गए ज्ञापनों और शिक्षा अधिकार जागरूकता अभियानों की नियमित जानकारी के लिए हमारे आधिकारिक फेसबुक पेज से जुड़ें।" data-en="Follow our official Facebook page for regular updates on parent meetings, memorandums submitted to district authorities, and education awareness drives across UP.">
+            उत्तर प्रदेश के विभिन्न जनपदों में हो रही अभिभावक बैठकों, जिला प्रशासन को सौंपे गए ज्ञापनों और शिक्षा अधिकार जागरूकता अभियानों की नियमित जानकारी के लिए हमारे आधिकारिक फेसबुक पेज से जुड़ें।
+          </p>
+
+          <div style="display:grid;gap:10px;margin-bottom:16px;">
+            <div style="padding:11px;border-radius:var(--radius-sm);background:var(--bg-surface-alt);border-left:4px solid var(--saffron);">
+              <strong style="font-size:0.89rem;" data-hi="📌 अभियान 1: UP शुल्क विनियमन अधिनियम 2018 जागरूकता" data-en="📌 Drive 1: UP Fee Regulation Act 2018 Enforcement">📌 अभियान 1: UP शुल्क विनियमन अधिनियम 2018 जागरूकता</strong>
+              <p style="font-size:0.82rem;color:var(--text-secondary);margin-top:2px;" data-hi="सत्र प्रारंभ होने से पूर्व सभी निजी विद्यालयों की वेबसाइट पर शुल्क संरचना सार्वजनिक कराने हेतु जिलाधिकारी व DIOS स्तर पर संवाद।" data-en="Engagement with District Magistrates & DIOS to ensure mandatory public disclosure of fee structures on school websites.">सत्र प्रारंभ होने से पूर्व सभी निजी विद्यालयों की वेबसाइट पर शुल्क संरचना सार्वजनिक कराने हेतु जिलाधिकारी व DIOS स्तर पर संवाद।</p>
+            </div>
+            <div style="padding:11px;border-radius:var(--radius-sm);background:var(--bg-surface-alt);border-left:4px solid var(--green);">
+              <strong style="font-size:0.89rem;" data-hi="📌 अभियान 2: पुस्तक व यूनिफॉर्म बाध्यता के विरुद्ध सहायता" data-en="📌 Drive 2: Action Against Forced Book & Uniform Vendors">📌 अभियान 2: पुस्तक व यूनिफॉर्म बाध्यता के विरुद्ध सहायता</strong>
+              <p style="font-size:0.82rem;color:var(--text-secondary);margin-top:2px;" data-hi="धारा-6 के उल्लंघन पर अभिभावकों के साक्ष्यों का संकलन एवं सक्षम प्राधिकारियों के समक्ष सामूहिक प्रतिनिधित्व।" data-en="Compiling documented parent evidence under Section 6 and representing collective grievances before authorities.">धारा-6 के उल्लंघन पर अभिभावकों के साक्ष्यों का संकलन एवं सक्षम प्राधिकारियों के समक्ष सामूहिक प्रतिनिधित्व।</p>
+            </div>
+            <div style="padding:11px;border-radius:var(--radius-sm);background:var(--bg-surface-alt);border-left:4px solid var(--navy);">
+              <strong style="font-size:0.89rem;" data-hi="📌 अभियान 3: सुरक्षित स्कूल परिवहन एवं बाल सुरक्षा" data-en="📌 Drive 3: Safe School Transport & Child Protection">📌 अभियान 3: सुरक्षित स्कूल परिवहन एवं बाल सुरक्षा</strong>
+              <p style="font-size:0.82rem;color:var(--text-secondary);margin-top:2px;" data-hi="स्कूल बसों में महिला अटेंडेंट, स्पीड गवर्नर, GPS तथा स्टाफ के पुलिस सत्यापन की अनिवार्यता पर बल।" data-en="Enforcing female attendants, speed governors, GPS tracking, and police verification of school staff.">स्कूल बसों में महिला अटेंडेंट, स्पीड गवर्नर, GPS तथा स्टाफ के पुलिस सत्यापन की अनिवार्यता पर बल।</p>
+            </div>
+          </div>
+
+          <a href="https://www.facebook.com/upspainfo/" target="_blank" rel="noopener noreferrer" class="btn btn-saffron" style="width:100%;" data-hi="📘 UPSPA आधिकारिक Facebook पेज देखें (@upspainfo)" data-en="📘 Visit UPSPA Official Facebook Page (@upspainfo)">
+            📘 UPSPA आधिकारिक Facebook पेज देखें (@upspainfo)
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SCHOOL TRANSPARENCY & RANKING (PHASE-2 PREVIEW)
+       ======================================================================== -->
+  <section class="section surface-alt" id="ranking">
+    <div class="container">
+      <div class="ranking-card">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px;">
+          <span style="background:var(--saffron);color:#FFFFFF;padding:4px 12px;border-radius:99px;font-size:0.78rem;font-weight:800;" data-hi="🚀 आगामी पहल (Phase-2 • डेटा संकलन जारी)" data-en="🚀 UPCOMING INITIATIVE (Phase-2 • Data Collection Underway)">🚀 आगामी पहल (Phase-2 • डेटा संकलन जारी)</span>
+          <a href="#grievance" class="btn btn-ghost-light" style="padding:8px 14px;font-size:0.84rem;" data-hi="📊 अपने स्कूल का फीडबैक दें" data-en="📊 Share Feedback on Your School">📊 अपने स्कूल का फीडबैक दें</a>
+        </div>
+        <h2 style="font-size:1.55rem;margin-bottom:8px;" data-hi="🏆 उत्तर प्रदेश विद्यालय पारदर्शिता एवं अभिभावक संतुष्टि रैंकिंग" data-en="🏆 Uttar Pradesh School Transparency & Parent Satisfaction Ranking">🏆 उत्तर प्रदेश विद्यालय पारदर्शिता एवं अभिभावक संतुष्टि रैंकिंग</h2>
+        <p style="color:#E2E8F0;font-size:0.94rem;max-width:820px;" data-hi="UPSPA द्वारा जनपदवार अभिभावक सर्वेक्षण, सार्वजनिक दस्तावेजों एवं वैधानिक अनुपालन के आधार पर विद्यालयों का पारदर्शी मूल्यांकन सूचकांक तैयार किया जा रहा है। इसके 4 मुख्य मानक होंगे:" data-en="UPSPA is building a transparent district-wise School Evaluation Index based on verified parent feedback and statutory compliance across 4 pillars:">
+          UPSPA द्वारा जनपदवार अभिभावक सर्वेक्षण, सार्वजनिक दस्तावेजों एवं वैधानिक अनुपालन के आधार पर विद्यालयों का पारदर्शी मूल्यांकन सूचकांक तैयार किया जा रहा है। इसके 4 मुख्य मानक होंगे:
+        </p>
+        <div class="pillar-grid">
+          <div class="pillar-item">
+            <strong style="color:#FDBA74;" data-hi="1. शुल्क पारदर्शिता (30%)" data-en="1. Fee Transparency (30%)">1. शुल्क पारदर्शिता (30%)</strong>
+            <p style="font-size:0.83rem;color:#E2E8F0;margin-top:4px;" data-hi="UP Fee Act 2018 के अनुसार वेबसाइट पर शुल्क प्रकाशन व पुस्तक-ड्रेस स्वतंत्रता।" data-en="Public fee disclosure under UP Fee Act 2018 & freedom from forced vendors.">UP Fee Act 2018 के अनुसार वेबसाइट पर शुल्क प्रकाशन व पुस्तक-ड्रेस स्वतंत्रता।</p>
+          </div>
+          <div class="pillar-item">
+            <strong style="color:#FDBA74;" data-hi="2. परिसर व परिवहन सुरक्षा (30%)" data-en="2. Campus & Transport Safety (30%)">2. परिसर व परिवहन सुरक्षा (30%)</strong>
+            <p style="font-size:0.83rem;color:#E2E8F0;margin-top:4px;" data-hi="स्कूल बस सुरक्षा मानक, CCTV, अग्निशमन, स्वच्छ पेयजल व POCSO समिति।" data-en="School bus safety norms, CCTV coverage, fire safety, RO water & POCSO.">स्कूल बस सुरक्षा मानक, CCTV, अग्निशमन, स्वच्छ पेयजल व POCSO समिति।</p>
+          </div>
+          <div class="pillar-item">
+            <strong style="color:#FDBA74;" data-hi="3. RTE व समावेशी शिक्षा (20%)" data-en="3. RTE & Inclusion (20%)">3. RTE व समावेशी शिक्षा (20%)</strong>
+            <p style="font-size:0.83rem;color:#E2E8F0;margin-top:4px;" data-hi="RTE 25% प्रवेश सहयोग, दिव्यांगजन अनुकूल सुविधाएं व समान अवसर।" data-en="RTE 25% admission compliance & barrier-free Divyang facilities.">RTE 25% प्रवेश सहयोग, दिव्यांगजन अनुकूल सुविधाएं व समान अवसर।</p>
+          </div>
+          <div class="pillar-item">
+            <strong style="color:#FDBA74;" data-hi="4. PTA व अभिभावक संवाद (20%)" data-en="4. PTA & Parent Dialogue (20%)">4. PTA व अभिभावक संवाद (20%)</strong>
+            <p style="font-size:0.83rem;color:#E2E8F0;margin-top:4px;" data-hi="लोकतांत्रिक अभिभावक-शिक्षक संघ (PTA) का गठन व शिकायतों का समयबद्ध निस्तारण।" data-en="Democratic PTA constitution & timely grievance resolution.">लोकतांत्रिक अभिभावक-शिक्षक संघ (PTA) का गठन व शिकायतों का समयबद्ध निस्तारण।</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       INTERACTIVE STUDENT ZONE (QUIZ + SAFE SCHOOL BUS GAME + ESSAY CORNER)
+       ======================================================================== -->
+  <section class="section" id="student-zone">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag" data-hi="विद्यार्थी एवं अभिभावक जागरूकता मंच" data-en="STUDENT & PARENT AWARENESS ZONE">विद्यार्थी एवं अभिभावक जागरूकता मंच</span>
+        <h2 data-hi="🎮 इंटरैक्टिव छात्र क्विज़, गेम एवं रचनात्मक कॉर्नर" data-en="🎮 Interactive Student Quiz, Game & Creative Corner">🎮 इंटरैक्टिव छात्र क्विज़, गेम एवं रचनात्मक कॉर्नर</h2>
+        <p data-hi="खेल-खेल में अपने शिक्षा अधिकार, बाल सुरक्षा व सड़क सुरक्षा का परीक्षण करें तथा अपने विचार साझा करें" data-en="Test your knowledge of student rights and road safety through play, or submit your creative writing/poster ideas">खेल-खेल में अपने शिक्षा अधिकार, बाल सुरक्षा व सड़क सुरक्षा का परीक्षण करें तथा अपने विचार साझा करें</p>
+      </div>
+
+      <div class="zone-tabs">
+        <button type="button" class="zone-btn active" id="tabQuizBtn" data-hi="🧠 अधिकार क्विज़ (10 प्रश्न)" data-en="🧠 Rights Quiz (10 Questions)">🧠 अधिकार क्विज़ (10 प्रश्न)</button>
+        <button type="button" class="zone-btn" id="tabGameBtn" data-hi="🚌 सुरक्षित स्कूल बस गेम" data-en="🚌 Safe School Bus Game">🚌 सुरक्षित स्कूल बस गेम</button>
+        <button type="button" class="zone-btn" id="tabCornerBtn" data-hi="🎨 छात्र निबंध / स्लोगन कॉर्नर" data-en="🎨 Student Essay / Slogan Corner">🎨 छात्र निबंध / स्लोगन कॉर्नर</button>
+      </div>
+
+      <!-- 1. Quiz Panel -->
+      <div class="quiz-card" id="quizPanel">
+        <div style="display:flex;justify-content:space-between;font-weight:800;font-size:0.86rem;color:var(--saffron);margin-bottom:10px;">
+          <span id="quizProg">प्रश्न 1 / 10</span>
+          <span id="quizScoreTxt">स्कोर: 0</span>
+        </div>
+        <h3 id="quizQText" style="font-size:1.08rem;margin-bottom:10px;"></h3>
+        <div class="quiz-opts" id="quizOptsContainer"></div>
+        <div id="quizExpBox" style="display:none;padding:12px;border-radius:8px;background:var(--bg-surface-alt);font-size:0.88rem;margin-bottom:12px;"></div>
+        <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+          <button type="button" class="btn btn-navy" id="quizRestartBtn" data-hi="🔄 पुनः प्रारंभ करें" data-en="🔄 Restart Quiz">🔄 पुनः प्रारंभ करें</button>
+          <button type="button" class="btn btn-saffron" id="quizNextBtn" style="display:none;" data-hi="अगला प्रश्न ➡️" data-en="Next Question ➡️">अगला प्रश्न ➡️</button>
+        </div>
+      </div>
+
+      <!-- 2. Mini-Game Panel -->
+      <div class="game-box" id="gamePanel" style="display:none;">
+        <div class="game-hud">
+          <span>🚌 <span data-hi="स्कोर" data-en="Score">स्कोर</span>: <strong id="gmScore">0</strong></span>
+          <span>❤️ <span data-hi="जीवन" data-en="Lives">जीवन</span>: <strong id="gmLives">3</strong></span>
+          <span>🏆 <span data-hi="सर्वश्रेष्ठ" data-en="Best">सर्वश्रेष्ठ</span>: <strong id="gmBest">0</strong></span>
+        </div>
+        <p style="font-size:0.84rem;color:var(--text-secondary);margin-bottom:10px;" data-hi="निर्देश: स्कूल बस (🚌) को बाएं/दाएं चलाकर 📚 किताब, 🛡️ सुरक्षा, ⛑️ हेलमेट व 🧰 फर्स्ट-एड बटोरें और ⚠️ खतरों से बचें!" data-en="Instructions: Steer the School Bus (🚌) left/right to collect 📚 Books, 🛡️ Safety, ⛑️ Helmet & 🧰 First-Aid while avoiding ⚠️ Hazards!">
+          निर्देश: स्कूल बस (🚌) को बाएं/दाएं चलाकर 📚 किताब, 🛡️ सुरक्षा, ⛑️ हेलमेट व 🧰 फर्स्ट-एड बटोरें और ⚠️ खतरों से बचें!
+        </p>
+        <div class="canvas-stage">
+          <canvas id="busCanvas"></canvas>
+        </div>
+        <div style="display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:12px;">
+          <button type="button" class="btn btn-saffron" id="busLeftBtn">⬅️ Left</button>
+          <button type="button" class="btn btn-green" id="busStartBtn" data-hi="▶️ गेम शुरू करें" data-en="▶️ Start Game">▶️ गेम शुरू करें</button>
+          <button type="button" class="btn btn-saffron" id="busRightBtn">Right ➡️</button>
+        </div>
+      </div>
+
+      <!-- 3. Student Creative Corner Panel -->
+      <div class="quiz-card" id="cornerPanel" style="display:none;">
+        <h3 style="margin-bottom:6px;color:var(--navy);" data-hi="🎨 विद्यार्थी रचनात्मक मंच: 'मेरा सुरक्षित और आदर्श विद्यालय'" data-en="🎨 Student Creative Corner: 'My Safe & Ideal School'">🎨 विद्यार्थी रचनात्मक मंच: 'मेरा सुरक्षित और आदर्श विद्यालय'</h3>
+        <p style="font-size:0.86rem;color:var(--text-secondary);margin-bottom:14px;" data-hi="विद्यार्थी अपने विचार, कविता, स्लोगन या निबंध सीधे UPSPA को भेज सकते हैं। चयनित प्रविष्टियों को संस्था के सोशल मीडिया मंच पर प्रकाशित किया जाएगा।" data-en="Students can submit slogans, poems, essays, or poster ideas directly to UPSPA. Selected entries will be featured on our official social channels.">
+          विद्यार्थी अपने विचार, कविता, स्लोगन या निबंध सीधे UPSPA को भेज सकते हैं। चयनित प्रविष्टियों को संस्था के सोशल मीडिया मंच पर प्रकाशित किया जाएगा।
+        </p>
+        <form id="studentCornerForm">
+          <div class="form-row">
+            <div class="field">
+              <label for="scName" data-hi="विद्यार्थी का नाम *" data-en="Student's Name *">विद्यार्थी का नाम *</label>
+              <input type="text" id="scName" required placeholder="विद्यार्थी का नाम" />
+            </div>
+            <div class="field">
+              <label for="scClass" data-hi="कक्षा व विद्यालय *" data-en="Class & School Name *">कक्षा व विद्यालय *</label>
+              <input type="text" id="scClass" required placeholder="उदा. कक्षा 8, स्कूल का नाम" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="scDistrict" data-hi="जनपद (District) *" data-en="District *">जनपद (District) *</label>
+              <select id="scDistrict" required></select>
+            </div>
+            <div class="field">
+              <label for="scCategory" data-hi="प्रविष्टि का प्रकार *" data-en="Entry Category *">प्रविष्टि का प्रकार *</label>
+              <select id="scCategory" required>
+                <option value="स्लोगन / नारा (Slogan)">स्लोगन / नारा (Slogan)</option>
+                <option value="लघु निबंध / विचार (Essay)">लघु निबंध / विचार (Essay)</option>
+                <option value="कविता (Poem)">कविता (Poem)</option>
+                <option value="पोस्टर / ड्राइंग विचार (Poster Idea)">पोस्टर / ड्राइंग विचार (Poster Idea)</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="scContent" data-hi="आपकी रचना / संदेश लिखें *" data-en="Write Your Slogan / Essay / Message *">आपकी रचना / संदेश लिखें *</label>
+            <textarea id="scContent" rows="4" required placeholder="अपना स्लोगन, कविता या विचार यहाँ लिखें..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-saffron" style="width:100%;" data-hi="📲 WhatsApp पर प्रविष्टि भेजें (+91-8126789334)" data-en="📲 Submit Entry on WhatsApp (+91-8126789334)">📲 WhatsApp पर प्रविष्टि भेजें (+91-8126789334)</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       LEADERSHIP & EXECUTIVE COMMITTEE
+       ======================================================================== -->
+  <section class="section surface-alt" id="leadership">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag" data-hi="संस्था का नेतृत्व" data-en="ORGANIZATION LEADERSHIP">संस्था का नेतृत्व</span>
+        <h2 data-hi="👥 प्रमुख पदाधिकारी एवं प्रथम कार्यकारिणी" data-en="👥 Principal Office Bearers & First Executive Committee">👥 प्रमुख पदाधिकारी एवं प्रथम कार्यकारिणी</h2>
+        <p data-hi="पंजीकृत कार्यालय: ग्राम औरंगाबाद गदाना, हापुड़ मार्ग, मोदीनगर, जनपद गाजियाबाद, उत्तर प्रदेश – 201204" data-en="Registered Office: Village Aurangabad Gadana, Hapur Road, Modinagar, Dist. Ghaziabad, Uttar Pradesh – 201204">पंजीकृत कार्यालय: ग्राम औरंगाबाद गदाना, हापुड़ मार्ग, मोदीनगर, जनपद गाजियाबाद, उत्तर प्रदेश – 201204</p>
+      </div>
+
+      <div class="grid-2" style="margin-bottom:22px;">
+        <div class="exec-card">
+          <div class="exec-badge">YB</div>
+          <div>
+            <span class="sec-tag" style="margin-bottom:4px;" data-hi="अध्यक्ष (President)" data-en="President">अध्यक्ष (President)</span>
+            <h3 style="font-size:1.15rem;margin-bottom:3px;" data-hi="श्री योगेंद्र बल्हारा (Yogendra Balhara)" data-en="Yogendra Balhara">श्री योगेंद्र बल्हारा (Yogendra Balhara)</h3>
+            <p style="font-size:0.9rem;color:var(--text-secondary);">📞 <a href="tel:+918126789334" style="font-weight:700;color:var(--saffron);">+91-8126789334</a> • <a href="https://wa.me/918126789334" target="_blank" rel="noopener noreferrer" style="color:var(--green);font-weight:700;">WhatsApp</a></p>
+          </div>
+        </div>
+
+        <div class="exec-card" style="border-left-color:var(--green);">
+          <div class="exec-badge" style="background:linear-gradient(135deg, var(--green), var(--navy));">VN</div>
+          <div>
+            <span class="sec-tag" style="margin-bottom:4px;" data-hi="महासचिव (General Secretary)" data-en="General Secretary">महासचिव (General Secretary)</span>
+            <h3 style="font-size:1.15rem;margin-bottom:3px;" data-hi="श्री विकास नेहरा (Vikas Nehra)" data-en="Vikas Nehra">श्री विकास नेहरा (Vikas Nehra)</h3>
+            <p style="font-size:0.9rem;color:var(--text-secondary);">📞 <a href="tel:+919410219232" style="font-weight:700;color:var(--saffron);">+91-9410219232</a> • <a href="https://wa.me/919410219232" target="_blank" rel="noopener noreferrer" style="color:var(--green);font-weight:700;">WhatsApp</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th data-hi="क्रम" data-en="S.No.">क्रम</th>
+              <th data-hi="पदनाम (Designation)" data-en="Designation">पदनाम (Designation)</th>
+              <th data-hi="पदाधिकारी का नाम (Name)" data-en="Name of Office Bearer">पदाधिकारी का नाम (Name)</th>
+            </tr>
+          </thead>
+          <tbody id="execRosterBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       FOOTER WITH SINGLE CLEAN EMOJIS ONLY
+       ======================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h4 data-hi="🏛️ उत्तर प्रदेश स्कूल पेरेंट्स एसोसिएशन" data-en="🏛️ UTTAR PRADESH SCHOOL PARENTS ASSOCIATION">🏛️ उत्तर प्रदेश स्कूल पेरेंट्स एसोसिएशन</h4>
+        <p style="font-size:0.88rem;color:#CBD5E1;margin-bottom:12px;" data-hi="सशक्त अभिभावक – श्रेष्ठ शिक्षा – उज्ज्वल भविष्य। उत्तर प्रदेश के विद्यार्थियों एवं अभिभावकों के वैधानिक अधिकारों की रक्षा हेतु समर्पित सामाजिक संगठन।" data-en="Empowered Parents – Quality Education – Bright Future. Dedicated to protecting the statutory rights of students and parents across Uttar Pradesh.">
+          सशक्त अभिभावक – श्रेष्ठ शिक्षा – उज्ज्वल भविष्य। उत्तर प्रदेश के विद्यार्थियों एवं अभिभावकों के वैधानिक अधिकारों की रक्षा हेतु समर्पित सामाजिक संगठन।
+        </p>
+        <ul class="footer-list">
+          <li data-hi="📍 ग्राम औरंगाबाद गदाना, हापुड़ मार्ग, मोदीनगर, जनपद गाजियाबाद, उ.प्र. – 201204" data-en="📍 Village Aurangabad Gadana, Hapur Road, Modinagar, Dist. Ghaziabad, U.P. – 201204">📍 ग्राम औरंगाबाद गदाना, हापुड़ मार्ग, मोदीनगर, जनपद गाजियाबाद, उ.प्र. – 201204</li>
+          <li><a href="https://upspa.gt.tc" target="_blank" rel="noopener noreferrer">🌐 https://upspa.gt.tc</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-hi="🔗 महत्वपूर्ण त्वरित लिंक" data-en="🔗 Important Quick Links">🔗 महत्वपूर्ण त्वरित लिंक</h4>
+        <ul class="footer-list">
+          <li><a href="#home" data-hi="🏠 मुख्य पृष्ठ (Home)" data-en="🏠 Home">🏠 मुख्य पृष्ठ (Home)</a></li>
+          <li><a href="#vision" data-hi="🎯 दृष्टि, मिशन व 11 प्रकोष्ठ" data-en="🎯 Vision, Mission & 11 Cells">🎯 दृष्टि, मिशन व 11 प्रकोष्ठ</a></li>
+          <li><a href="#toolkit" data-hi="🧮 फीस कैलकुलेटर व सुरक्षा ऑडिट" data-en="🧮 Fee Calculator & Safety Audit">🧮 फीस कैलकुलेटर व सुरक्षा ऑडिट</a></li>
+          <li><a href="#orders" data-hi="📜 शासनादेश (GO) लाइब्रेरी" data-en="📜 Government Orders (GO) Library">📜 शासनादेश (GO) लाइब्रेरी</a></li>
+          <li><a href="#faq" data-hi="⚖️ UP Fee Act 2018 व विस्तृत FAQ" data-en="⚖️ UP Fee Act 2018 & Detailed FAQ">⚖️ UP Fee Act 2018 व विस्तृत FAQ</a></li>
+          <li><a href="#grievance" data-hi="📝 शिकायत दर्ज करें व आवेदन ड्राफ्ट" data-en="📝 Submit Grievance & Legal Drafts">📝 शिकायत दर्ज करें व आवेदन ड्राफ्ट</a></li>
+          <li><a href="#membership" data-hi="🤝 ऑनलाइन सदस्यता लें (₹101 / ₹501)" data-en="🤝 Online Membership (₹101 / ₹501)">🤝 ऑनलाइन सदस्यता लें (₹101 / ₹501)</a></li>
+          <li><a href="#community" data-hi="📲 आधिकारिक WhatsApp ग्रुप QR" data-en="📲 Official WhatsApp Group QR">📲 आधिकारिक WhatsApp ग्रुप QR</a></li>
+          <li><a href="#student-zone" data-hi="🎮 छात्र क्विज़, गेम व रचनात्मक कॉर्नर" data-en="🎮 Student Quiz, Game & Creative Corner">🎮 छात्र क्विज़, गेम व रचनात्मक कॉर्नर</a></li>
+          <li><a href="#ranking" data-hi="🏆 स्कूल पारदर्शिता रैंकिंग" data-en="🏆 School Transparency Ranking">🏆 स्कूल पारदर्शिता रैंकिंग</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-hi="☎️ संपर्क एवं हेल्पलाइन" data-en="☎️ Contact & Helplines">☎️ संपर्क एवं हेल्पलाइन</h4>
+        <ul class="footer-list">
+          <li><a href="tel:+918126789334" data-hi="👨‍💼 अध्यक्ष (योगेंद्र बल्हारा): +91-8126789334" data-en="👨‍💼 President (Yogendra Balhara): +91-8126789334">👨‍💼 अध्यक्ष (योगेंद्र बल्हारा): +91-8126789334</a></li>
+          <li><a href="tel:+919410219232" data-hi="👨‍💼 महासचिव (विकास नेहरा): +91-9410219232" data-en="👨‍💼 General Secretary (Vikas Nehra): +91-9410219232">👨‍💼 महासचिव (विकास नेहरा): +91-9410219232</a></li>
+          <li><a href="https://chat.whatsapp.com/KwzCUUuyjYGFDgX4VjnSqg?s=qt&p=a&iam=2" target="_blank" rel="noopener noreferrer" data-hi="💬 आधिकारिक WhatsApp ग्रुप से जुड़ें" data-en="💬 Join Official WhatsApp Group">💬 आधिकारिक WhatsApp ग्रुप से जुड़ें</a></li>
+          <li><a href="https://wa.me/918126789334" target="_blank" rel="noopener noreferrer" data-hi="📞 WhatsApp सहायता: +91-8126789334" data-en="📞 WhatsApp Helpdesk: +91-8126789334">📞 WhatsApp सहायता: +91-8126789334</a></li>
+          <li><a href="mailto:upspainfo@gmail.com">📧 upspainfo@gmail.com</a></li>
+          <li><a href="https://www.facebook.com/upspainfo/" target="_blank" rel="noopener noreferrer">📘 Facebook: facebook.com/upspainfo</a></li>
+          <li data-hi="🆘 चाइल्डलाइन: 1098 | साइबर: 1930 | IGRS: 1076" data-en="🆘 Childline: 1098 | Cyber: 1930 | UP IGRS: 1076">🆘 चाइल्डलाइन: 1098 | साइबर: 1930 | IGRS: 1076</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-row">
+        <div>© 2026 <strong>UTTAR PRADESH SCHOOL PARENTS ASSOCIATION (UPSPA)</strong>. <span data-hi="सर्वाधिकार सुरक्षित।" data-en="All Rights Reserved.">सर्वाधिकार सुरक्षित।</span></div>
+        <div>👁️ <span data-hi="पोर्टल विज़िट:" data-en="Portal Visits:">पोर्टल विज़िट:</span> <strong id="visitCounter">1,084</strong></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Helpdesk Button -->
+  <a href="https://wa.me/918126789334?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20UPSPA%2C%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A4%AF%20%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80%20%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%A8%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4" target="_blank" rel="noopener noreferrer" class="wa-float">
+    💬 <span class="wa-txt" data-hi="WhatsApp सहायता" data-en="WhatsApp Help">WhatsApp सहायता</span>
+  </a>
+
+  <div class="toast-banner" id="toastBanner"></div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      "use strict";
+
+      /* ----------------------------------------------------------------------
+         SAFE STORAGE HELPERS (Never crash inside sandboxed iframes)
+         ---------------------------------------------------------------------- */
+      function safeGet(key, fallback) {
+        try {
+          var val = window.localStorage.getItem(key);
+          return val !== null ? val : fallback;
+        } catch (e) {
+          return fallback;
+        }
+      }
+
+      function safeSet(key, value) {
+        try {
+          window.localStorage.setItem(key, value);
+        } catch (e) {
+          /* Ignore storage restriction */
+        }
+      }
+
+      function showToast(msg) {
+        var el = document.getElementById("toastBanner");
+        if (!el) return;
+        el.textContent = msg;
+        el.style.display = "block";
+        clearTimeout(window._upspaToast);
+        window._upspaToast = setTimeout(function () {
+          el.style.display = "none";
+        }, 3500);
+      }
+
+      function copyPlainText(text, successMsg) {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand("copy");
+          showToast(successMsg);
+        } catch (err) {
+          showToast(text);
+        }
+        document.body.removeChild(ta);
+      }
+
+      /* ----------------------------------------------------------------------
+         CONSTANTS & DATASETS
+         ---------------------------------------------------------------------- */
+      var UPSPA_WA_PHONE = "918126789334";
+      var UPSPA_WA_GROUP = "https://chat.whatsapp.com/KwzCUUuyjYGFDgX4VjnSqg?s=qt&p=a&iam=2";
+      var currentLang = "hi";
+      var activeFaqCat = "all";
+      var currentTplKey = "principal";
+
+      var specializedCells = [
+        { icon: "🤝", hi: "अभिभावक सहायता प्रकोष्ठ", en: "Parent Help Cell" },
+        { icon: "📚", hi: "शिक्षा एवं शोध प्रकोष्ठ", en: "Education & Research Cell" },
+        { icon: "⚖️", hi: "विधिक मार्गदर्शन प्रकोष्ठ", en: "Legal Guidance Cell" },
+        { icon: "🛡️", hi: "बाल अधिकार एवं सुरक्षा प्रकोष्ठ", en: "Child Rights & Safety Cell" },
+        { icon: "💰", hi: "शुल्क एवं पारदर्शिता प्रकोष्ठ", en: "Fee & Transparency Cell" },
+        { icon: "🚌", hi: "विद्यालय परिवहन सुरक्षा प्रकोष्ठ", en: "School Transport Safety Cell" },
+        { icon: "💻", hi: "डिजिटल एवं साइबर सुरक्षा प्रकोष्ठ", en: "Digital & Cyber Safety Cell" },
+        { icon: "📢", hi: "मीडिया एवं जनसंपर्क प्रकोष्ठ", en: "Media & Public Relations Cell" },
+        { icon: "👧", hi: "महिला एवं बालिका सुरक्षा प्रकोष्ठ", en: "Women & Girl Child Safety Cell" },
+        { icon: "♿", hi: "दिव्यांग विद्यार्थी सहायता प्रकोष्ठ", en: "Divyang Student Support Cell" },
+        { icon: "📋", hi: "शिकायत एवं समन्वय प्रकोष्ठ", en: "Grievance & Coordination Cell" }
+      ];
+
+      var safetyAuditItems = [
+        { hi: "स्कूल बस में महिला अटेंडेंट (Female Attendant) की नियमित उपस्थिति", en: "Regular presence of a Female Attendant in the school bus" },
+        { hi: "बस में कार्यशील GPS ट्रैकिंग, CCTV कैमरा व स्पीड गवर्नर (अधिकतम 40 km/h)", en: "Working GPS tracking, CCTV camera & Speed Governor (max 40 km/h) in bus" },
+        { hi: "बस में फर्स्ट-एड बॉक्स, अग्निशमन यंत्र व खिड़कियों पर मजबूत ग्रिल", en: "First-Aid kit, Fire Extinguisher & horizontal window grills in bus" },
+        { hi: "सभी ड्राइवर, कंडक्टर, गार्ड व स्टाफ का पुलिस सत्यापन (Police Verification)", en: "Police verification of all drivers, conductors, guards & support staff" },
+        { hi: "विद्यालय परिसर, गलियारों व मुख्य द्वार पर कार्यशील CCTV कैमरे", en: "Functional CCTV cameras across campus corridors & entry/exit gates" },
+        { hi: "स्वच्छ एवं सुरक्षित RO पेयजल तथा अलग-अलग स्वच्छ शौचालय", en: "Clean, safe RO drinking water & separate hygienic washrooms" },
+        { hi: "वैध अग्निशमन (Fire NOC) एवं भवन सुरक्षा प्रमाण पत्र की उपलब्धता", en: "Valid Fire Safety NOC & Building Safety Certificate" },
+        { hi: "वेबसाइट व नोटिस बोर्ड पर सत्र शुरू होने से 60 दिन पूर्व शुल्क विवरण का प्रकाशन", en: "Public display of fee structure on website/notice board 60 days before session" },
+        { hi: "खुले बाजार से किताबें, कॉपियां व यूनिफॉर्म खरीदने की पूर्ण स्वतंत्रता", en: "Complete freedom to buy books, notebooks & uniforms from open market" },
+        { hi: "निर्वाचित अभिभावक-शिक्षक संघ (PTA) एवं बाल सुरक्षा/POCSO समिति का गठन", en: "Elected Parent-Teacher Association (PTA) & Child Safety/POCSO committee" }
+      ];
+
+      var goLibraryData = [
+        {
+          title_hi: "उ.प्र. स्ववित्तपोषित स्वतंत्र विद्यालय (शुल्क विनियमन) अधिनियम, 2018",
+          title_en: "UP Self-Financed Independent Schools (Fee Regulation) Act, 2018",
+          auth_hi: "उत्तर प्रदेश विधानमंडल / शासन",
+          auth_en: "UP Legislature / State Govt.",
+          desc_hi: "वार्षिक शुल्क वृद्धि CPI+5% तक सीमित, किताब-यूनिफॉर्म की बाध्यता पर रोक (धारा-6), तथा DFRC द्वारा शिकायत निवारण।",
+          desc_en: "Caps annual fee hike at CPI+5%, prohibits forced book/uniform vendors (Sec. 6), and establishes DFRC."
+        },
+        {
+          title_hi: "निःशुल्क और अनिवार्य बाल शिक्षा का अधिकार अधिनियम, 2009 (RTE Act)",
+          title_en: "Right of Children to Free and Compulsory Education (RTE) Act, 2009",
+          auth_hi: "भारत सरकार / बेसिक शिक्षा विभाग",
+          auth_en: "Govt. of India / Basic Education Dept.",
+          desc_hi: "धारा 12(1)(c) के तहत 25% निःशुल्क प्रवेश, TC न रोकना (धारा-5), शारीरिक व मानसिक दंड पर पूर्ण प्रतिबंध (धारा-17)।",
+          desc_en: "25% free seats under Sec 12(1)(c), no TC denial (Sec 5), total ban on corporal punishment (Sec 17)."
+        },
+        {
+          title_hi: "स्कूल बस एवं बाल वाहन सुरक्षा दिशा-निर्देश (उ.प्र. मोटर यान नियम)",
+          title_en: "School Bus & Transport Safety Guidelines (UP Motor Vehicle Rules)",
+          auth_hi: "माननीय सर्वोच्च न्यायालय / उ.प्र. परिवहन विभाग",
+          auth_en: "Hon'ble Supreme Court / UP Transport Dept.",
+          desc_hi: "पीला रंग, स्पीड गवर्नर (40 km/h), महिला अटेंडेंट, सीट क्षमता से अधिक बच्चों को न बैठाना व चालक का 5 वर्ष का अनुभव अनिवार्य।",
+          desc_en: "Golden yellow paint, speed governor (40 km/h), female attendant, zero overcrowding & 5+ yrs driver experience."
+        },
+        {
+          title_hi: "लैंगिक अपराधों से बालकों का संरक्षण अधिनियम, 2012 (POCSO)",
+          title_en: "Protection of Children from Sexual Offences (POCSO) Act, 2012",
+          auth_hi: "भारत सरकार / बाल अधिकार संरक्षण आयोग",
+          auth_en: "Govt. of India / NCPCR & UPSCPCR",
+          desc_hi: "विद्यालय परिसर में बाल सुरक्षा नीति, स्टाफ का पुलिस सत्यापन, गोपनीय शिकायत तंत्र और त्वरित विधिक सुरक्षा।",
+          desc_en: "Mandatory child protection policy, staff police verification, confidential reporting & strict legal protection."
+        },
+        {
+          title_hi: "CBSE / CISCE संबद्धता उप-नियम (Affiliation Bye-Laws)",
+          title_en: "CBSE / CISCE Affiliation Bye-Laws & Safety Circulars",
+          auth_hi: "केंद्रीय माध्यमिक शिक्षा बोर्ड (CBSE) / CISCE",
+          auth_en: "CBSE / CISCE Board",
+          desc_hi: "NCERT पुस्तकों को प्राथमिकता, स्कूल परिसर में व्यावसायिक दुकान न चलाना, तथा अभिभावक-शिक्षक संघ (PTA) का गठन।",
+          desc_en: "Preference to NCERT books, ban on commercial shops inside campus, and mandatory PTA constitution."
+        },
+        {
+          title_hi: "दिव्यांगजन अधिकार अधिनियम, 2016 (RPWD Act)",
+          title_en: "Rights of Persons with Disabilities (RPWD) Act, 2016",
+          auth_hi: "सामाजिक न्याय एवं अधिकारिता मंत्रालय",
+          auth_en: "Ministry of Social Justice & Empowerment",
+          desc_hi: "समावेशी शिक्षा, प्रवेश से इनकार पर रोक, बाधारहित रैंप एवं परीक्षा में श्रुतलेखक व अतिरिक्त समय का अधिकार।",
+          desc_en: "Inclusive education, non-discrimination in admission, barrier-free ramps, scribe & extra exam time."
+        }
+      ];
+
+      var districtCoordinators = [
+        { dist_hi: "गाजियाबाद (मुख्यालय - मोदीनगर)", dist_en: "Ghaziabad (HQ - Modinagar)", status_hi: "सक्रिय राज्य मुख्यालय", status_en: "Active State HQ", contact: "+91-8126789334" },
+        { dist_hi: "मेरठ (Meerut)", dist_en: "Meerut", status_hi: "इकाई विस्तार जारी", status_en: "Unit Expansion Active", contact: "+91-9410219232" },
+        { dist_hi: "गौतमबुद्ध नगर (Noida)", dist_en: "Gautam Buddha Nagar", status_hi: "संयोजक आमंत्रित", status_en: "Coordinator Invited", contact: "+91-8126789334" },
+        { dist_hi: "हापुड़ (Hapur)", dist_en: "Hapur", status_hi: "सक्रिय संपर्क केंद्र", status_en: "Active Contact Point", contact: "+91-8126789334" },
+        { dist_hi: "लखनऊ (Lucknow)", dist_en: "Lucknow", status_hi: "संयोजक आमंत्रित", status_en: "Coordinator Invited", contact: "+91-8126789334" },
+        { dist_hi: "कानपुर नगर (Kanpur)", dist_en: "Kanpur Nagar", status_hi: "संयोजक आमंत्रित", status_en: "Coordinator Invited", contact: "+91-8126789334" },
+        { dist_hi: "आगरा (Agra)", dist_en: "Agra", status_hi: "संयोजक आमंत्रित", status_en: "Coordinator Invited", contact: "+91-8126789334" },
+        { dist_hi: "वाराणसी व प्रयागराज", dist_en: "Varanasi & Prayagraj", status_hi: "संयोजक आमंत्रित", status_en: "Coordinator Invited", contact: "+91-8126789334" }
+      ];
+
+      var faqData = [
+        {
+          cat: "fee",
+          badge_hi: "UP शुल्क विनियमन अधिनियम, 2018 (धारा 4)",
+          badge_en: "UP Fee Regulation Act, 2018 (Section 4)",
+          q_hi: "1. क्या उत्तर प्रदेश के निजी स्कूल हर साल अपनी मनमर्जी से फीस बढ़ा सकते हैं?",
+          q_en: "1. Can private schools in Uttar Pradesh arbitrarily increase fees every year?",
+          a_hi: "<strong>नहीं।</strong> उत्तर प्रदेश स्ववित्तपोषित स्वतंत्र विद्यालय (शुल्क विनियमन) अधिनियम, 2018 के अनुसार:<br>• कोई भी मान्यता प्राप्त निजी स्कूल अपनी मर्जी से फीस नहीं बढ़ा सकता। वार्षिक शुल्क वृद्धि की अधिकतम सीमा <strong>उपभोक्ता मूल्य सूचकांक (CPI) + अधिकतम 5%</strong> तक ही सीमित है।<br>• प्रत्येक स्कूल को आगामी शैक्षणिक सत्र शुरू होने से कम से कम <strong>60 दिन पहले</strong> अपनी पूर्ण शुल्क संरचना (Fee Structure) सार्वजनिक रूप से वेबसाइट व नोटिस बोर्ड पर प्रकाशित करनी अनिवार्य है।",
+          a_en: "<strong>No.</strong> Under the UP Self-Financed Independent Schools (Fee Regulation) Act, 2018:<br>• Schools cannot hike fees arbitrarily. Annual fee increase is strictly capped at the latest <strong>Consumer Price Index (CPI) + up to 5%</strong>.<br>• Every school must publish its complete fee structure on its website and notice board at least <strong>60 days prior</strong> to the commencement of admissions."
+        },
+        {
+          cat: "fee",
+          badge_hi: "UP शुल्क विनियमन अधिनियम, 2018 (धारा 6)",
+          badge_en: "UP Fee Regulation Act, 2018 (Section 6)",
+          q_hi: "2. क्या स्कूल अभिभावकों को किसी विशेष दुकान या स्कूल परिसर से किताबें, कॉपी, जूते या यूनिफॉर्म खरीदने के लिए बाध्य कर सकता है?",
+          q_en: "2. Can a school force parents to buy books, notebooks, shoes, or uniforms from a specific shop or inside the school?",
+          a_hi: "<strong>बिल्कुल नहीं, यह कानूनन अपराध है।</strong> अधिनियम की धारा-6 के तहत कोई भी विद्यालय छात्र या अभिभावक को किसी निर्धारित विक्रेता या स्कूल काउंटर से पाठ्यपुस्तकें, कॉपियां, स्टेशनरी, जूते या यूनिफॉर्म खरीदने के लिए प्रत्यक्ष या अप्रत्यक्ष रूप से बाध्य नहीं कर सकता। साथ ही, स्कूल न्यूनतम <strong>5 वर्ष</strong> तक यूनिफॉर्म का डिज़ाइन या रंग नहीं बदल सकता।",
+          a_en: "<strong>Strictly Prohibited.</strong> Under Section 6 of the Act, no school can directly or indirectly compel parents or students to purchase textbooks, notebooks, stationery, shoes, or uniforms from a specific vendor or school store. Furthermore, schools cannot change the uniform design/color for at least <strong>5 consecutive academic years</strong>."
+        },
+        {
+          cat: "fee",
+          badge_hi: "UP शुल्क विनियमन अधिनियम, 2018 (धारा 3 व 5)",
+          badge_en: "UP Fee Regulation Act, 2018 (Sections 3 & 5)",
+          q_hi: "3. क्या निजी स्कूल हर साल एडमिशन फीस, री-एडमिशन फीस या डेवलपमेंट चार्ज वसूल सकते हैं?",
+          q_en: "3. Can private schools charge Admission Fee, Re-admission Fee, or Development Charges every year?",
+          a_hi: "<strong>नहीं।</strong> प्रवेश शुल्क (Admission Fee) छात्र से केवल एक बार—स्कूल में प्रथम प्रवेश के समय (या बोर्ड स्तर पर कक्षा 9/11 में नए प्रवेश पर)—ही लिया जा सकता है। हर साल 'री-एडमिशन फीस' या छिपे हुए मदों में अवैध वसूली पूर्णतः प्रतिबंधित है। वैकल्पिक सुविधाओं (जैसे परिवहन, बोर्डिंग, विशेष भ्रमण) का शुल्क केवल उन्हीं छात्रों से लिया जा सकता है जो इनका उपयोग करते हैं।",
+          a_en: "<strong>No.</strong> Admission fee can be charged only once at the time of initial entry into the school (or fresh admission in Class 9/11). Charging annual 're-admission fees' or hidden charges is illegal. Optional facilities (transport, boarding, excursions) can only be charged from students who opt for them."
+        },
+        {
+          cat: "fee",
+          badge_hi: "UP शुल्क अधिनियम (धारा 8 व 9) - शिकायत निवारण",
+          badge_en: "UP Fee Act (Sections 8 & 9) - Grievance Redressal",
+          q_hi: "4. यदि कोई निजी स्कूल नियमों का उल्लंघन कर अधिक फीस वसूले, तो शिकायत करने की वैधानिक प्रक्रिया क्या है?",
+          q_en: "4. What is the statutory procedure to file a complaint if a private school violates fee rules?",
+          a_hi: "अधिनियम के अंतर्गत 3-स्तरीय निवारण व्यवस्था है:<br>1. <strong>चरण-1 (स्कूल स्तर):</strong> सर्वप्रथम स्कूल प्रधानाचार्य/प्रबंधन को लिखित शिकायत दें। स्कूल को <strong>15 कार्यदिवस</strong> के भीतर उत्तर व समाधान देना अनिवार्य है।<br>2. <strong>चरण-2 (जिला शुल्क नियामक समिति - DFRC):</strong> 15 दिन में समाधान न होने पर जिलाधिकारी (DM) की अध्यक्षता वाली DFRC (सदस्य सचिव: DIOS) में साक्ष्यों सहित शिकायत दर्ज करें। DFRC को जुर्माना लगाने व अतिरिक्त फीस वापस कराने का अधिकार है।<br>3. <strong>चरण-3 (मंडलीय अपील):</strong> DFRC के आदेश से असंतुष्ट होने पर मंडलायुक्त की अध्यक्षता वाली मंडलीय समिति में अपील की जा सकती है।",
+          a_en: "The Act establishes a 3-tier redressal mechanism:<br>1. <strong>Step 1 (School Level):</strong> Submit a written complaint to the Principal/Management. The school must respond within <strong>15 working days</strong>.<br>2. <strong>Step 2 (District Fee Regulatory Committee - DFRC):</strong> If unresolved after 15 working days, file a complaint with evidence before the DFRC chaired by the District Magistrate (Member Secretary: DIOS). DFRC can impose penalties and order fee refunds.<br>3. <strong>Step 3 (Divisional Appeal):</strong> Appeals against DFRC orders lie before the Divisional Self-Financed Independent School Appellate Authority."
+        },
+        {
+          cat: "fee",
+          badge_hi: "UP शुल्क अधिनियम एवं शिक्षा बोर्ड नियम",
+          badge_en: "UP Fee Act & Board Affiliation Bye-Laws",
+          q_hi: "5. अभिभावक-शिक्षक संघ (PTA) क्या है और फीस विवाद में इसकी क्या भूमिका है?",
+          q_en: "5. What is a Parent-Teacher Association (PTA) and what is its role in fee disputes?",
+          a_hi: "प्रत्येक मान्यता प्राप्त विद्यालय में अभिभावकों और शिक्षकों के निर्वाचित प्रतिनिधियों से मिलकर <strong>अभिभावक-शिक्षक संघ (PTA)</strong> का गठन अनिवार्य है। UP शुल्क विनियमन अधिनियम, 2018 के तहत एक पंजीकृत PTA को सामूहिक रूप से विद्यालय की अवैध शुल्क वृद्धि या नियम उल्लंघन के विरुद्ध <strong>DFRC</strong> में शिकायत दर्ज कराने का सीधा वैधानिक अधिकार प्राप्त है।",
+          a_en: "Every recognized school must constitute a <strong>Parent-Teacher Association (PTA)</strong> comprising elected parent and teacher representatives. Under the UP Fee Regulation Act, 2018, a registered PTA has direct legal locus standi to file collective complaints before the <strong>DFRC</strong> against illegal fee hikes."
+        },
+        {
+          cat: "rte",
+          badge_hi: "निःशुल्क और अनिवार्य बाल शिक्षा का अधिकार अधिनियम, 2009",
+          badge_en: "Right to Education (RTE) Act, 2009 - Section 12(1)(c)",
+          q_hi: "6. RTE अधिनियम, 2009 के तहत निजी स्कूलों में 25% निःशुल्क प्रवेश का क्या नियम है?",
+          q_en: "6. What is the 25% free admission rule in private schools under the RTE Act, 2009?",
+          a_hi: "RTE अधिनियम की धारा 12(1)(c) के अंतर्गत सभी गैर-सहायता प्राप्त निजी विद्यालयों (अल्पसंख्यक संस्थानों को छोड़कर) में प्रवेश स्तर (नर्सरी/कक्षा-1) की कुल सीटों में से न्यूनतम <strong>25% सीटें</strong> अलाभित समूह एवं दुर्बल वर्ग के बच्चों के लिए आरक्षित हैं। इन बच्चों को कक्षा-8 तक निःशुल्क शिक्षा दी जाती है तथा विद्यालय किसी भी प्रकार की कैपिटेशन फीस या प्रवेश परीक्षा (Screening Test) नहीं ले सकता।",
+          a_en: "Under Section 12(1)(c) of the RTE Act, all unaided private schools (excluding minority institutions) must reserve at least <strong>25% of entry-level seats</strong> (Pre-primary/Class 1) for children from disadvantaged groups and weaker sections. They receive free education up to Class 8, and schools cannot charge capitation fees or conduct screening tests."
+        },
+        {
+          cat: "rte",
+          badge_hi: "RTE अधिनियम, 2009 (धारा 5, 16 व 17)",
+          badge_en: "RTE Act, 2009 (Sections 5, 16 & 17)",
+          q_hi: "7. क्या कोई स्कूल विवादित फीस बकाया होने पर बच्चे की TC (स्थानांतरण प्रमाण पत्र) रोक सकता है, परीक्षा से वंचित कर सकता है या दंडित कर सकता है?",
+          q_en: "7. Can a school withhold a Transfer Certificate (TC), bar a student from exams, or punish them over disputed fees?",
+          a_hi: "<strong>नहीं।</strong><br>• <strong>धारा 5:</strong> किसी भी बच्चे को दूसरे विद्यालय में प्रवेश लेने हेतु TC देने से इनकार नहीं किया जा सकता; विलंब करने पर प्रधानाचार्य के विरुद्ध अनुशासनात्मक कार्रवाई का प्रावधान है।<br>• <strong>धारा 17:</strong> विद्यालय में किसी भी बालक को शारीरिक दंड (Corporal Punishment) या मानसिक उत्पीड़न देना पूर्णतः प्रतिबंधित है। बच्चे को कक्षा से बाहर खड़ा करना, अपमानित करना या परीक्षा से रोकना बाल अधिकारों का गंभीर उल्लंघन है।",
+          a_en: "<strong>No.</strong><br>• <strong>Section 5:</strong> No child can be denied a Transfer Certificate (TC) to join another school; delay attracts disciplinary action against the Head of School.<br>• <strong>Section 17:</strong> Physical punishment or mental harassment of any child is strictly prohibited. Humiliating students, making them stand outside class, or barring them from exams over fee disputes is illegal."
+        },
+        {
+          cat: "rte",
+          badge_hi: "RTE अधिनियम, 2009 (धारा 21)",
+          badge_en: "RTE Act, 2009 (Section 21)",
+          q_hi: "8. सरकारी एवं सहायता प्राप्त विद्यालयों में विद्यालय प्रबंधन समिति (SMC) के क्या अधिकार हैं?",
+          q_en: "8. What are the powers of the School Management Committee (SMC) in government and aided schools?",
+          a_hi: "प्रत्येक सरकारी व सहायता प्राप्त विद्यालय में <strong>विद्यालय प्रबंधन समिति (SMC)</strong> का गठन अनिवार्य है, जिसमें कम से कम <strong>75% सदस्य</strong> विद्यालय में पढ़ने वाले बच्चों के माता-पिता/अभिभावक (जिनमें 50% महिलाएं) होते हैं। SMC विद्यालय के कामकाज की निगरानी, सरकारी अनुदानों के उपयोग, मध्याह्न भोजन गुणवत्ता और विद्यालय विकास योजना तैयार करने का कार्य करती है।",
+          a_en: "Every government and aided school must constitute a <strong>School Management Committee (SMC)</strong> where at least <strong>75% members</strong> are parents/guardians of enrolled students (with 50% women). The SMC monitors school functioning, utilization of grants, mid-day meal quality, and prepares the School Development Plan."
+        },
+        {
+          cat: "safety",
+          badge_hi: "POCSO अधिनियम, 2012 एवं बाल सुरक्षा दिशा-निर्देश",
+          badge_en: "POCSO Act, 2012 & School Safety Guidelines",
+          q_hi: "9. विद्यालयों में बच्चों की सुरक्षा और POCSO अधिनियम, 2012 के अंतर्गत क्या अनिवार्य नियम हैं?",
+          q_en: "9. What are the mandatory child safety and POCSO Act, 2012 rules in schools?",
+          a_hi: "प्रत्येक विद्यालय के लिए निम्नलिखित सुरक्षा मानक अनिवार्य हैं:<br>• सभी शिक्षक व गैर-शिक्षण कर्मचारियों (ड्राइवर, कंडक्टर, गार्ड, सफाईकर्मी) का <strong>पुलिस सत्यापन (Police Verification)</strong> अनिवार्य है।<br>• विद्यालय परिसर, गलियारों व मुख्य द्वार पर कार्यशील <strong>CCTV कैमरे</strong> तथा बालिकाओं के शौचालयों के बाहर महिला सहायक की तैनाती।<br>• POCSO अधिनियम के तहत किसी भी यौन उत्पीड़न या दुर्व्यवहार की सूचना पुलिस/विशेष किशोर पुलिस इकाई को देना अनिवार्य है तथा पीड़ित बच्चे की पहचान पूर्णतः गोपनीय रखी जाती है। आपात सहायता हेतु <strong>चाइल्डलाइन 1098</strong> उपलब्ध है।",
+          a_en: "Every school must ensure:<br>• Mandatory <strong>Police Verification</strong> of all teaching and non-teaching staff (drivers, conductors, guards, housekeeping).<br>• Functional <strong>CCTV cameras</strong> across corridors/gates and female attendants outside girls' washrooms.<br>• Mandatory reporting of any abuse under POCSO Act with strict confidentiality of the child's identity. Emergency helpline: <strong>Childline 1098</strong>."
+        },
+        {
+          cat: "safety",
+          badge_hi: "किशोर न्याय अधिनियम, 2015 एवं एंटी-बुलिंग नियम",
+          badge_en: "Juvenile Justice Act, 2015 & Anti-Bullying Norms",
+          q_hi: "10. विद्यालय में रैगिंग, बुलिंग (Bullying) या मानसिक तनाव से बच्चों को बचाने के लिए क्या व्यवस्था होनी चाहिए?",
+          q_en: "10. What safeguards must schools maintain against bullying, ragging, and exam stress?",
+          a_hi: "किशोर न्याय अधिनियम, 2015 एवं राष्ट्रीय शिक्षा नीति (NEP 2020) के तहत प्रत्येक विद्यालय में <strong>बाल सुरक्षा एवं एंटी-बुलिंग समिति</strong> तथा प्रशिक्षित काउंसलर की व्यवस्था होनी चाहिए। किसी छात्र को धमकाना, साइबर बुलिंग करना या भेदभाव करना दंडनीय है। गंभीर मामलों में अभिभावक <strong>बाल कल्याण समिति (CWC)</strong> या राज्य बाल अधिकार संरक्षण आयोग में शिकायत कर सकते हैं।",
+          a_en: "Under the Juvenile Justice Act, 2015 and NEP 2020, every school must establish a <strong>Child Safety & Anti-Bullying Committee</strong> along with counseling support. Bullying, ragging, or discrimination is actionable, and grievances can be escalated to the <strong>Child Welfare Committee (CWC)</strong> or State Commission for Protection of Child Rights."
+        },
+        {
+          cat: "transport",
+          badge_hi: "विद्यालय परिवहन एवं सड़क सुरक्षा नियम (उ.प्र. मोटर यान नियम)",
+          badge_en: "School Transport & Road Safety Rules (UP Motor Vehicle Rules)",
+          q_hi: "11. स्कूल बसों और वैन में विद्यार्थियों की सुरक्षा हेतु कौन-से नियम अनिवार्य हैं?",
+          q_en: "11. What safety rules are mandatory for school buses and vans?",
+          a_hi: "माननीय सर्वोच्च न्यायालय एवं उत्तर प्रदेश परिवहन विभाग के निर्देशानुसार:<br>• स्कूल बस का रंग <strong>पीला (Golden Yellow)</strong> होना चाहिए तथा आगे व पीछे स्पष्ट रूप से <strong>'SCHOOL BUS'</strong> व स्कूल का नाम/हेल्पलाइन नंबर लिखा होना चाहिए।<br>• बस में <strong>स्पीड गवर्नर (अधिकतम 40 किमी/घंटा)</strong>, GPS ट्रैकिंग, कार्यशील CCTV कैमरा, फर्स्ट-एड बॉक्स और अग्निशमन यंत्र (Fire Extinguisher) अनिवार्य हैं।<br>• खिड़कियों पर मजबूत ग्रिल (Horizontal Grills), दरवाजों पर सुरक्षित लॉक, प्रशिक्षित चालक (कम से कम 5 वर्ष का अनुभव) तथा छात्राओं के होने पर <strong>महिला अटेंडेंट</strong> अनिवार्य है। निर्धारित सीट क्षमता से अधिक बच्चों को बैठाना अवैध है।",
+          a_en: "As per Supreme Court & UP Transport Department guidelines:<br>• School buses must be painted <strong>Golden Yellow</strong> with <strong>'SCHOOL BUS'</strong>, school name, and helpline clearly displayed.<br>• Must have a <strong>Speed Governor (max 40 km/h)</strong>, GPS, working CCTV, First-Aid Kit, and Fire Extinguisher.<br>• Horizontal window grills, reliable door locks, experienced driver (5+ years), and a <strong>female attendant</strong> when girl students travel are mandatory. Overcrowding beyond seating capacity is strictly illegal."
+        },
+        {
+          cat: "other",
+          badge_hi: "दिव्यांगजन अधिकार अधिनियम, 2016 (RPWD Act)",
+          badge_en: "Rights of Persons with Disabilities (RPWD) Act, 2016",
+          q_hi: "12. दिव्यांग विद्यार्थियों के समावेशी शिक्षा और सुविधाओं के क्या वैधानिक अधिकार हैं?",
+          q_en: "12. What are the statutory rights of Divyang (children with disabilities) students in schools?",
+          a_hi: "दिव्यांगजन अधिकार अधिनियम, 2016 के अंतर्गत कोई भी मान्यता प्राप्त विद्यालय दिव्यांगता के आधार पर किसी बच्चे को प्रवेश देने से इनकार नहीं कर सकता। विद्यालयों को बाधारहित रैंप, सुलभ शौचालय, सहायक उपकरण, विशेष शिक्षक सहयोग तथा परीक्षाओं में <strong>श्रुतलेखक (Scribe) एवं अतिरिक्त समय</strong> जैसी उचित सुविधाएं (Reasonable Accommodation) प्रदान करना अनिवार्य है।",
+          a_en: "Under the RPWD Act, 2016, no recognized school can deny admission on grounds of disability. Schools must provide barrier-free ramps, accessible washrooms, assistive support, and exam accommodations such as a <strong>scribe and compensatory extra time</strong>."
+        },
+        {
+          cat: "other",
+          badge_hi: "खाद्य सुरक्षा अधिनियम 2006 एवं PM POSHAN योजना",
+          badge_en: "Food Safety Act 2006 & PM POSHAN Scheme",
+          q_hi: "13. स्कूल कैंटीन, पेयजल और मध्याह्न भोजन (PM POSHAN) की गुणवत्ता को लेकर क्या नियम हैं?",
+          q_en: "13. What rules govern school canteens, drinking water, and Mid-Day Meals (PM POSHAN)?",
+          a_hi: "FSSAI दिशा-निर्देशों व खाद्य सुरक्षा अधिनियम, 2006 के तहत विद्यालयों में स्वच्छ एवं सुरक्षित RO पेयजल की उपलब्धता अनिवार्य है। स्कूल कैंटीन व उसके 50 मीटर के दायरे में बच्चों के स्वास्थ्य के लिए हानिकारक जंक फूड की बिक्री पर रोक है। सरकारी/सहायता प्राप्त विद्यालयों में PM POSHAN (मध्याह्न भोजन) की गुणवत्ता व स्वच्छता की नियमित जांच अभिभावक समिति (SMC) कर सकती है।",
+          a_en: "Under FSSAI regulations and the Food Safety Act, 2006, schools must provide clean, safe drinking water. Sale of unhealthy junk food inside school canteens and within 50 meters of school premises is restricted. In government/aided schools, parents/SMC can inspect PM POSHAN mid-day meal hygiene and quality."
+        },
+        {
+          cat: "other",
+          badge_hi: "सूचना का अधिकार अधिनियम, 2005 (RTI Act)",
+          badge_en: "Right to Information (RTI) Act, 2005",
+          q_hi: "14. अभिभावक स्कूल की मान्यता, फीस या सरकारी ग्रांट की जानकारी लेने के लिए RTI का उपयोग कैसे कर सकते हैं?",
+          q_en: "14. How can parents use the RTI Act, 2005 to obtain information about school recognition, fees, or grants?",
+          a_hi: "सूचना का अधिकार अधिनियम, 2005 के तहत कोई भी नागरिक <strong>₹10 शुल्क</strong> के साथ संबंधित जन सूचना अधिकारी—जैसे जिला विद्यालय निरीक्षक (DIOS), बेसिक शिक्षा अधिकारी (BSA), या शिक्षा बोर्ड (CBSE/UP Board)—से किसी विद्यालय की मान्यता स्थिति, जमा किए गए शुल्क विवरण, अग्नि/भवन सुरक्षा प्रमाण पत्र, RTE सीटों की संख्या और सरकारी अनुदानों की प्रमाणित प्रति प्राप्त कर सकता है। 30 दिनों में सूचना देना अनिवार्य है।",
+          a_en: "Under the RTI Act, 2005, any citizen can file an application (with ₹10 fee) before the Public Information Officer—such as DIOS, BSA, or the Education Board—to obtain certified copies of a school's recognition status, submitted fee statements, fire/building safety certificates, RTE seat allocation, and grant utilization within 30 days."
+        },
+        {
+          cat: "other",
+          badge_hi: "डिजिटल सुरक्षा एवं गैर-मान्यता प्राप्त विद्यालय संचालन पर रोक",
+          badge_en: "Cyber Safety & Unrecognized School Operations",
+          q_hi: "15. साइबर सुरक्षा और बिना मान्यता संचालित विद्यालयों/कक्षाओं के विरुद्ध अभिभावक क्या कदम उठाएं?",
+          q_en: "15. What steps should parents take regarding cyber safety and unrecognized school operations?",
+          a_hi: "• <strong>डिजिटल सुरक्षा:</strong> बच्चों को अनजान लिंक, ऑनलाइन गेमिंग धोखाधड़ी और सोशल मीडिया बुलिंग से बचाएं। किसी भी साइबर अपराध की स्थिति में तुरंत राष्ट्रीय साइबर हेल्पलाइन <strong>1930</strong> या <em>cybercrime.gov.in</em> पर शिकायत करें।<br>• <strong>गैर-मान्यता प्राप्त संचालन (ज्ञापन उद्देश्य 7.27):</strong> यदि कोई विद्यालय बिना संबंधित बोर्ड की मान्यता के उच्च कक्षाएं या अवैध शाखा चला रहा है, तो प्रमाण सहित DIOS, BSA एवं संबंधित बोर्ड को लिखित सूचना देकर वैधानिक कार्रवाई कराई जा सकती है।",
+          a_en: "• <strong>Cyber Safety:</strong> Protect children from phishing links, online gaming scams, and cyberbullying. Report any cyber incident immediately on National Cyber Helpline <strong>1930</strong> or <em>cybercrime.gov.in</em>.<br>• <strong>Unrecognized Operations (MoA Obj. 7.27):</strong> If a school runs classes or branches without board affiliation, parents can report it with proof to DIOS, BSA, and the concerned Board for legal action."
+        }
+      ];
+
+      var templatesData = {
+        principal: {
+          hi: "सेवा में,\nश्रीमान प्रधानाचार्य / प्रबंधक महोदय,\n[विद्यालय का नाम व पता लिखें]\n\nविषय: उत्तर प्रदेश स्ववित्तपोषित स्वतंत्र विद्यालय (शुल्क विनियमन) अधिनियम, 2018 एवं शासन के नियमों के अनुपालन बाबत।\n\nमहोदय/महोदया,\nसादर अवगत कराना है कि मेरा/मेरी पुत्र/पुत्री [विद्यार्थी का नाम], कक्षा [कक्षा व सेक्शन], आपके विद्यालय में अध्ययनरत है।\n\nविद्यालय द्वारा [मनमानी फीस वृद्धि / किसी विशेष दुकान से किताबें व यूनिफॉर्म खरीदने की बाध्यता / अन्य समस्या] किया जा रहा है, जो कि उत्तर प्रदेश शुल्क विनियमन अधिनियम, 2018 की धारा-4 एवं धारा-6 तथा माननीय न्यायालय व शिक्षा विभाग के दिशा-निर्देशों के विपरीत है।\n\nअतः आपसे विनम्र अनुरोध है कि उक्त विषय पर नियमसंगत कार्यवाही करते हुए अगले 15 कार्यदिवस के भीतर लिखित रूप से अवगत कराने का कष्ट करें।\n\nभवदीय,\nनाम: [अभिभावक का नाम]\nमोबाइल नंबर: [आपका मोबाइल नंबर]\nदिनांक: [आज की तिथि]",
+          en: "To,\nThe Principal / Manager,\n[Write School Name & Address]\n\nSubject: Compliance with UP Self-Financed Independent Schools (Fee Regulation) Act, 2018 and Government Directives.\n\nRespected Sir/Madam,\nI wish to bring to your kind notice that my ward [Student's Name], studying in Class [Class & Section], is a regular student of your institution.\n\nIt has been observed that [mention issue: arbitrary fee hike / compulsion to buy books & uniforms from a specific vendor / other issue], which is contrary to Sections 4 & 6 of the UP Fee Regulation Act, 2018 and guidelines issued by the Education Department.\n\nYou are kindly requested to review the matter in accordance with statutory rules and provide a written response within 15 working days.\n\nYours sincerely,\nName: [Parent's Name]\nMobile: [Your Mobile Number]\nDate: [Today's Date]"
+        },
+        dfrc: {
+          hi: "सेवा में,\nमाननीय अध्यक्ष (जिलाधिकारी महोदय) / सदस्य सचिव (जिला विद्यालय निरीक्षक),\nजिला शुल्क नियामक समिति (DFRC),\nजनपद [आपका जनपद], उत्तर प्रदेश।\n\nविषय: [विद्यालय का नाम] द्वारा उत्तर प्रदेश शुल्क विनियमन अधिनियम, 2018 के उल्लंघन के संबंध में वैधानिक शिकायत।\n\nमहोदय,\nनिवेदन है कि प्रार्थी [अभिभावक का नाम] का पुत्र/पुत्री [विद्यालय का नाम] में कक्षा [कक्षा] में अध्ययनरत है। उक्त विद्यालय द्वारा [अवैध शुल्क वृद्धि / किताब-यूनिफॉर्म की बाध्यता / अन्य उल्लंघन] किया जा रहा है।\n\nप्रार्थी द्वारा दिनांक [स्कूल को दिए आवेदन की तिथि] को विद्यालय प्रबंधन को लिखित शिकायत दी गई थी (प्रति संलग्न), किंतु 15 कार्यदिवस व्यतीत होने के पश्चात भी कोई समाधान नहीं किया गया है।\n\nअतः महोदय से निवेदन है कि उत्तर प्रदेश शुल्क विनियमन अधिनियम, 2018 की धारा-8 के अंतर्गत प्रकरण की जांच कर विद्यालय के विरुद्ध नियमानुसार दंडात्मक व सुधारात्मक आदेश पारित करने की कृपा करें।\n\nसंलग्नक: 1. स्कूल को दी गई शिकायत की पावती 2. शुल्क रसीद / साक्ष्य की प्रति\n\nप्रार्थी:\n[अभिभावक का नाम व पता]\nमोबाइल: [मोबाइल नंबर] | दिनांक: [तिथि]",
+          en: "To,\nThe Hon'ble Chairperson (District Magistrate) / Member Secretary (DIOS),\nDistrict Fee Regulatory Committee (DFRC),\nDistrict [Your District], Uttar Pradesh.\n\nSubject: Formal Complaint against [School Name] for violation of the UP Fee Regulation Act, 2018.\n\nRespected Sir,\nI respectfully submit that my ward is studying in Class [Class] at [School Name]. The school management is indulging in [illegal fee hike / forced purchase of books & uniforms / other violation].\n\nA written complaint was submitted to the school management on [Date of School Complaint] (copy enclosed), however, no resolution has been provided even after the statutory period of 15 working days.\n\nIt is therefore requested that an inquiry be initiated under Section 8 of the UP Fee Regulation Act, 2018 and appropriate corrective and penal directions be issued.\n\nEnclosures: 1. Copy of acknowledged school complaint 2. Fee receipt / supporting evidence\n\nApplicant:\n[Parent's Name & Address]\nMobile: [Mobile Number] | Date: [Date]"
+        },
+        rti: {
+          hi: "सेवा में,\nजन सूचना अधिकारी (PIO),\nकार्यालय जिला विद्यालय निरीक्षक (DIOS) / जिला बेसिक शिक्षा अधिकारी (BSA),\nजनपद [आपका जनपद], उत्तर प्रदेश।\n\nविषय: सूचना का अधिकार अधिनियम, 2005 की धारा 6(1) के अंतर्गत सूचना उपलब्ध कराने बाबत।\n\nमहोदय,\nकृपया [विद्यालय का नाम व पता] के संबंध में निम्नलिखित प्रमाणित सूचनाएं उपलब्ध कराने का कष्ट करें:\n1. उक्त विद्यालय को किस कक्षा तक एवं किस शिक्षा बोर्ड से मान्यता प्राप्त है? मान्यता प्रमाण पत्र की प्रमाणित प्रति उपलब्ध कराएं।\n2. उत्तर प्रदेश शुल्क विनियमन अधिनियम, 2018 के अंतर्गत विद्यालय द्वारा वर्तमान सत्र हेतु जमा की गई शुल्क संरचना (Fee Structure) की प्रमाणित प्रति उपलब्ध कराएं।\n3. विद्यालय के भवन सुरक्षा, अग्निशमन (Fire NOC) एवं परिवहन सुरक्षा प्रमाण पत्रों की अद्यतन स्थिति की जानकारी दें।\n\nआवेदन शुल्क ₹10 का पोस्टल ऑर्डर/चालान संलग्न है। कृपया निर्धारित 30 दिवस की समय-सीमा में सूचना उपलब्ध कराएं।\n\nआवेदक:\n[आपका नाम व पूरा पता]\nमोबाइल: [मोबाइल नंबर] | दिनांक: [तिथि]",
+          en: "To,\nThe Public Information Officer (PIO),\nOffice of District Inspector of Schools (DIOS) / Basic Shiksha Adhikari (BSA),\nDistrict [Your District], Uttar Pradesh.\n\nSubject: Application for Information under Section 6(1) of the Right to Information (RTI) Act, 2005.\n\nSir/Madam,\nKindly provide certified copies of the following information regarding [School Name & Address]:\n1. Up to which class and from which Education Board is the said school recognized? Provide a certified copy of the recognition certificate.\n2. Provide a certified copy of the current academic session's Fee Structure submitted by the school under the UP Fee Regulation Act, 2018.\n3. Provide the current status of the school's Building Safety Certificate, Fire NOC, and Transport Safety compliance.\n\nThe prescribed RTI fee of ₹10 is enclosed. Please provide the information within the statutory period of 30 days.\n\nApplicant:\n[Your Name & Full Address]\nMobile: [Mobile Number] | Date: [Date]"
+        }
+      };
+
+      var upDistricts = [
+        "Ghaziabad (गाजियाबाद)", "Gautam Buddha Nagar (गौतमबुद्ध नगर)", "Meerut (मेरठ)", "Lucknow (लखनऊ)",
+        "Kanpur Nagar (कानपुर नगर)", "Agra (आगरा)", "Varanasi (वाराणसी)", "Prayagraj (प्रयागराज)",
+        "Bareilly (बरेली)", "Moradabad (मुरादाबाद)", "Aligarh (अलीगढ़)", "Saharanpur (सहारनपुर)",
+        "Muzaffarnagar (मुजफ्फरनगर)", "Hapur (हापुड़)", "Bulandshahr (बुलंदशहर)", "Baghpat (बागपत)",
+        "Shamli (शामली)", "Bijnor (बिजनौर)", "Amroha (अमरोहा)", "Sambhal (संभल)",
+        "Rampur (रामपुर)", "Mathura (मथुरा)", "Firozabad (फिरोजाबाद)", "Mainpuri (मैनपुरी)",
+        "Etah (एटा)", "Kasganj (कासगंज)", "Hathras (हाथरस)", "Jhansi (झांसी)",
+        "Jalaun (जालौन)", "Lalitpur (ललितपुर)", "Gorakhpur (गोरखपुर)", "Ayodhya (अयोध्या)",
+        "Azamgarh (आजमगढ़)", "Jaunpur (जौनपुर)", "Mirzapur (मिर्जापुर)", "Sultanpur (सुल्तानपुर)",
+        "Barabanki (बाराबंकी)", "Unnao (उन्नाव)", "Rae Bareli (रायबरेली)", "Sitapur (सीतापुर)",
+        "Hardoi (हरदोई)", "Lakhimpur Kheri (लखीमपुर खीरी)", "Shahjahanpur (शाहजहांपुर)", "Pilibhit (पीलीभीत)",
+        "Budaun (बदायूं)", "Farrukhabad (फर्रुखाबाद)", "Kannauj (कन्नौज)", "Etawah (इटावा)",
+        "Auraiya (औरैया)", "Kanpur Dehat (कानपुर देहात)", "Fatehpur (फतेहपुर)", "Pratapgarh (प्रतापगढ़)",
+        "Kaushambi (कौशाम्बी)", "Banda (बांदा)", "Chitrakoot (चित्रकूट)", "Hamirpur (हमीरपुर)",
+        "Mahoba (महोबा)", "Gonda (गोंडा)", "Bahraich (बहराइच)", "Shravasti (श्रावस्ती)",
+        "Balrampur (बलरामपुर)", "Basti (बस्ती)", "Siddharthnagar (सिद्धार्थनगर)", "Sant Kabir Nagar (संत कबीर नगर)",
+        "Maharajganj (महाराजगंज)", "Kushinagar (कुशीनगर)", "Deoria (देवरिया)", "Mau (मऊ)",
+        "Ballia (बलिया)", "Ghazipur (गाजीपुर)", "Chandauli (चंदौली)", "Sonbhadra (सोनभद्र)",
+        "Bhadohi (भदोही)", "Ambedkar Nagar (अंबेडकर नगर)", "Amethi (अमेठी)"
+      ];
+
+      var executiveRoster = [
+        { pos_hi: "अध्यक्ष (President)", pos_en: "President", name: "श्री योगेंद्र बल्हारा (Yogendra Balhara)" },
+        { pos_hi: "वरिष्ठ उपाध्यक्ष (Senior Vice President)", pos_en: "Senior Vice President", name: "श्री विनोद त्यागी (Vinod Tyagi)" },
+        { pos_hi: "उपाध्यक्ष (Vice President)", pos_en: "Vice President", name: "श्री अवधेश शाक्या (Awadhesh Shakya)" },
+        { pos_hi: "महासचिव (General Secretary)", pos_en: "General Secretary", name: "श्री विकास नेहरा (Vikas Nehra)" },
+        { pos_hi: "संयुक्त सचिव (Joint Secretary)", pos_en: "Joint Secretary", name: "श्री विनीत अवस्थी (Vineet Awasthi)" },
+        { pos_hi: "संगठन सचिव (Organization Secretary)", pos_en: "Organization Secretary", name: "श्री रिंकू (Rinku)" },
+        { pos_hi: "सांस्कृतिक सचिव (Cultural Secretary)", pos_en: "Cultural Secretary", name: "रानू शर्मा (Ranu Sharma)" },
+        { pos_hi: "कोषाध्यक्ष (Treasurer)", pos_en: "Treasurer", name: "श्री कविंदर (Kavinder)" },
+        { pos_hi: "उप-कोषाध्यक्ष (Deputy Treasurer)", pos_en: "Deputy Treasurer", name: "श्रीमती मोनिका त्यागी (Monika Tyagi)" },
+        { pos_hi: "कार्यकारिणी सदस्य (Executive Member)", pos_en: "Executive Member", name: "श्रीमती कविता पांचाल (Kavita Panchal)" },
+        { pos_hi: "कार्यकारिणी सदस्य (Executive Member)", pos_en: "Executive Member", name: "श्रीमती संगीता चौधरी (Sangeeta Chaudhary)" },
+        { pos_hi: "कार्यकारिणी सदस्य (Executive Member)", pos_en: "Executive Member", name: "श्री सलमान मेहंदी (Salman Mehndi)" },
+        { pos_hi: "कार्यकारिणी सदस्य (Executive Member)", pos_en: "Executive Member", name: "श्री शैलेंद्र (Shailendra)" },
+        { pos_hi: "कार्यकारिणी सदस्य (Executive Member)", pos_en: "Executive Member", name: "श्री प्रदीप (Pradeep)" },
+        { pos_hi: "कार्यकारिणी सदस्य (Executive Member)", pos_en: "Executive Member", name: "श्री राहुल जोशी (Rahul Joshi)" }
+      ];
+
+      var quizQuestions = [
+        {
+          q_hi: "उत्तर प्रदेश शुल्क विनियमन अधिनियम, 2018 के तहत स्कूल को लिखित शिकायत देने के बाद समाधान के लिए कितने कार्यदिवस का समय मिलता है?",
+          q_en: "Under the UP Fee Regulation Act, 2018, how many working days does a school have to resolve a written parent complaint?",
+          opts_hi: ["7 कार्यदिवस", "15 कार्यदिवस", "30 कार्यदिवस", "60 कार्यदिवस"],
+          opts_en: ["7 Working Days", "15 Working Days", "30 Working Days", "60 Working Days"],
+          ans: 1,
+          exp_hi: "अधिनियम के अनुसार स्कूल को 15 कार्यदिवस के भीतर शिकायत का निस्तारण करना अनिवार्य है, जिसके बाद जिला शुल्क नियामक समिति (DFRC) में अपील की जा सकती है।",
+          exp_en: "Schools must respond within 15 working days, after which parents can appeal to the District Fee Regulatory Committee (DFRC)."
+        },
+        {
+          q_hi: "RTE अधिनियम, 2009 की धारा 12(1)(c) के तहत निजी विद्यालयों में प्रवेश स्तर पर कितने प्रतिशत सीटें निःशुल्क शिक्षा हेतु आरक्षित हैं?",
+          q_en: "Under Section 12(1)(c) of the RTE Act, 2009, what percentage of entry-level seats in private schools are reserved for free education?",
+          opts_hi: ["10%", "15%", "25%", "50%"],
+          opts_en: ["10%", "15%", "25%", "50%"],
+          ans: 2,
+          exp_hi: "RTE अधिनियम के तहत अलाभित समूह एवं दुर्बल वर्ग के बच्चों के लिए 25% सीटें आरक्षित हैं।",
+          exp_en: "25% of entry-level seats are reserved for children belonging to disadvantaged groups and weaker sections."
+        },
+        {
+          q_hi: "नियमों के अनुसार कोई निजी विद्यालय कम से कम कितने वर्षों तक स्कूल यूनिफॉर्म (ड्रेस) नहीं बदल सकता?",
+          q_en: "According to UP rules, for at least how many years can a private school NOT change its school uniform?",
+          opts_hi: ["1 वर्ष", "2 वर्ष", "3 वर्ष", "5 वर्ष"],
+          opts_en: ["1 Year", "2 Years", "3 Years", "5 Years"],
+          ans: 3,
+          exp_hi: "अभिभावकों को अनावश्यक आर्थिक बोझ से बचाने के लिए न्यूनतम 5 वर्ष तक यूनिफॉर्म में बदलाव प्रतिबंधित है।",
+          exp_en: "Schools cannot change uniform designs/colors for at least 5 academic years."
+        },
+        {
+          q_hi: "बच्चों की आपातकालीन सुरक्षा एवं सहायता के लिए राष्ट्रीय चाइल्डलाइन नंबर क्या है?",
+          q_en: "What is the national Childline emergency helpline number for child protection?",
+          opts_hi: ["1098", "1930", "108", "102"],
+          opts_en: ["1098", "1930", "108", "102"],
+          ans: 0,
+          exp_hi: "1098 बच्चों की सुरक्षा व सहायता के लिए 24x7 निःशुल्क राष्ट्रीय आपातकालीन हेल्पलाइन है।",
+          exp_en: "1098 is the 24x7 toll-free national emergency helpline for children."
+        },
+        {
+          q_hi: "स्कूल बस में स्पीड गवर्नर की अधिकतम निर्धारित गति सीमा क्या है?",
+          q_en: "What is the maximum speed limit set by the speed governor in a school bus?",
+          opts_hi: ["60 किमी/घंटा", "50 किमी/घंटा", "40 किमी/घंटा", "80 किमी/घंटा"],
+          opts_en: ["60 km/h", "50 km/h", "40 km/h", "80 km/h"],
+          ans: 2,
+          exp_hi: "विद्यार्थियों की सुरक्षा हेतु स्कूल बसों की अधिकतम गति 40 किमी/घंटा निर्धारित है।",
+          exp_en: "School buses must be fitted with speed governors capped at 40 km/h."
+        },
+        {
+          q_hi: "किसी भी प्रकार के साइबर अपराध या ऑनलाइन धोखाधड़ी की शिकायत किस राष्ट्रीय हेल्पलाइन नंबर पर की जाती है?",
+          q_en: "Which national helpline number is used to report cybercrime or online fraud?",
+          opts_hi: ["1090", "1930", "1076", "112"],
+          opts_en: ["1090", "1930", "1076", "112"],
+          ans: 1,
+          exp_hi: "साइबर अपराध की त्वरित शिकायत के लिए 1930 डायल करें या cybercrime.gov.in पर जाएं।",
+          exp_en: "Dial 1930 or visit cybercrime.gov.in to immediately report cyber incidents."
+        },
+        {
+          q_hi: "जिला शुल्क नियामक समिति (DFRC) का अध्यक्ष कौन होता है?",
+          q_en: "Who chairs the District Fee Regulatory Committee (DFRC) in Uttar Pradesh?",
+          opts_hi: ["प्रधानाचार्य", "जिलाधिकारी (DM)", "पुलिस अधीक्षक", "नगर आयुक्त"],
+          opts_en: ["School Principal", "District Magistrate (DM)", "Superintendent of Police", "Municipal Commissioner"],
+          ans: 1,
+          exp_hi: "प्रत्येक जनपद में जिलाधिकारी (DM) DFRC के अध्यक्ष तथा जिला विद्यालय निरीक्षक (DIOS) सदस्य सचिव होते हैं।",
+          exp_en: "The District Magistrate (DM) is the Chairperson and DIOS is the Member Secretary of DFRC."
+        },
+        {
+          q_hi: "RTE अधिनियम, 2009 की कौन-सी धारा विद्यालयों में शारीरिक दंड और मानसिक उत्पीड़न पर पूर्ण प्रतिबंध लगाती है?",
+          q_en: "Which section of the RTE Act, 2009 completely prohibits physical punishment and mental harassment?",
+          opts_hi: ["धारा 5", "धारा 12", "धारा 17", "धारा 25"],
+          opts_en: ["Section 5", "Section 12", "Section 17", "Section 25"],
+          ans: 2,
+          exp_hi: "RTE अधिनियम की धारा 17 के तहत किसी भी बच्चे को शारीरिक दंड देना या मानसिक रूप से प्रताड़ित करना दंडनीय अपराध है।",
+          exp_en: "Section 17 strictly prohibits corporal punishment and mental harassment of children."
+        },
+        {
+          q_hi: "सूचना का अधिकार (RTI) अधिनियम, 2005 के तहत जन सूचना अधिकारी को कितने दिनों में जानकारी देनी होती है?",
+          q_en: "Under the RTI Act, 2005, within how many days must the Public Information Officer provide information?",
+          opts_hi: ["15 दिन", "30 दिन", "45 दिन", "90 दिन"],
+          opts_en: ["15 Days", "30 Days", "45 Days", "90 Days"],
+          ans: 1,
+          exp_hi: "सामान्य परिस्थितियों में आवेदन प्राप्त होने के 30 दिनों के भीतर सूचना उपलब्ध कराना अनिवार्य है।",
+          exp_en: "Information must be provided within 30 days of receipt of the RTI application."
+        },
+        {
+          q_hi: "सरकारी व सहायता प्राप्त विद्यालयों की विद्यालय प्रबंधन समिति (SMC) में कितने प्रतिशत सदस्य अभिभावक होते हैं?",
+          q_en: "What percentage of members in a School Management Committee (SMC) must be parents/guardians?",
+          opts_hi: ["25%", "50%", "75%", "100%"],
+          opts_en: ["25%", "50%", "75%", "100%"],
+          ans: 2,
+          exp_hi: "RTE नियम के अनुसार SMC में कम से कम 75% सदस्य बच्चों के माता-पिता/अभिभावक होते हैं।",
+          exp_en: "At least 75% of SMC members must be parents or guardians of students enrolled in the school."
+        }
+      ];
+
+      /* ----------------------------------------------------------------------
+         THEME & LANGUAGE ENGINE (100% Reliable)
+         ---------------------------------------------------------------------- */
+      function setTheme(theme) {
+        document.documentElement.setAttribute("data-theme", theme);
+        safeSet("upspa_theme", theme);
+        var btn = document.getElementById("themeToggleBtn");
+        if (btn) {
+          btn.textContent = theme === "dark" ? "☀️ Light" : "🌙 Dark";
+        }
+        drawIdleBus();
+      }
+
+      function setLanguage(lang) {
+        currentLang = lang;
+        document.documentElement.lang = lang;
+        safeSet("upspa_lang", lang);
+
+        var langBtn = document.getElementById("langToggleBtn");
+        if (langBtn) {
+          langBtn.textContent = lang === "hi" ? "🌐 English" : "🌐 हिन्दी";
+        }
+
+        var searchInput = document.getElementById("faqSearchInput");
+        if (searchInput) {
+          searchInput.placeholder =
+            lang === "hi"
+              ? "अपना प्रश्न या विषय खोजें (जैसे: फीस वृद्धि, किताब, TC, RTE, स्कूल बस, RTI)..."
+              : "Search any question or topic (e.g., Fee hike, Books, TC, RTE, School bus, RTI)...";
+        }
+
+        var nodes = document.querySelectorAll("[data-hi][data-en]");
+        for (var i = 0; i < nodes.length; i++) {
+          var el = nodes[i];
+          var txt = el.getAttribute(lang === "hi" ? "data-hi" : "data-en");
+          if (txt !== null) {
+            if (txt.indexOf("<span>") !== -1) {
+              el.innerHTML = txt;
+            } else {
+              el.textContent = txt;
+            }
+          }
+        }
+
+        renderCells();
+        renderSafetyAudit();
+        renderGOLibrary();
+        renderFAQs();
+        renderTemplate();
+        renderCoordinators();
+        renderExecutiveRoster();
+        renderQuiz();
+        drawIdleBus();
+      }
+
+      var langBtnEl = document.getElementById("langToggleBtn");
+      if (langBtnEl) {
+        langBtnEl.addEventListener("click", function () {
+          setLanguage(currentLang === "hi" ? "en" : "hi");
+        });
+      }
+
+      var themeBtnEl = document.getElementById("themeToggleBtn");
+      if (themeBtnEl) {
+        themeBtnEl.addEventListener("click", function () {
+          var cur = document.documentElement.getAttribute("data-theme") || "light";
+          setTheme(cur === "dark" ? "light" : "dark");
+        });
+      }
+
+      var mobileNavBtn = document.getElementById("mobileNavBtn");
+      var mainNav = document.getElementById("mainNav");
+      if (mobileNavBtn && mainNav) {
+        mobileNavBtn.addEventListener("click", function () {
+          mainNav.classList.toggle("open");
+        });
+        mainNav.querySelectorAll("a").forEach(function (a) {
+          a.addEventListener("click", function () {
+            mainNav.classList.remove("open");
+          });
+        });
+      }
+
+      /* ----------------------------------------------------------------------
+         RENDER DYNAMIC LISTS
+         ---------------------------------------------------------------------- */
+      function populateDistrictDropdowns() {
+        ["gDistrict", "mDistrict", "scDistrict"].forEach(function (id) {
+          var sel = document.getElementById(id);
+          if (!sel) return;
+          sel.innerHTML = "";
+          upDistricts.forEach(function (d) {
+            var opt = document.createElement("option");
+            opt.value = d;
+            opt.textContent = d;
+            sel.appendChild(opt);
+          });
+        });
+      }
+
+      function renderCells() {
+        var box = document.getElementById("cellsContainer");
+        if (!box) return;
+        box.innerHTML = specializedCells
+          .map(function (c) {
+            return '<div class="cell-pill"><span style="font-size:1.25rem;">' + c.icon + "</span><span>" + (currentLang === "hi" ? c.hi : c.en) + "</span></div>";
+          })
+          .join("");
+      }
+
+      function renderSafetyAudit() {
+        var box = document.getElementById("safetyAuditList");
+        if (!box) return;
+        var checkedStates = [];
+        box.querySelectorAll(".s-chk").forEach(function (c, i) {
+          checkedStates[i] = c.checked;
+        });
+
+        box.innerHTML = safetyAuditItems
+          .map(function (item, idx) {
+            var isChecked = checkedStates[idx] ? "checked" : "";
+            return (
+              '<label class="audit-row">' +
+              '<input type="checkbox" class="s-chk" data-idx="' + idx + '" ' + isChecked + " />" +
+              "<span>" + (currentLang === "hi" ? item.hi : item.en) + "</span>" +
+              "</label>"
+            );
+          })
+          .join("");
+
+        box.querySelectorAll(".s-chk").forEach(function (chk) {
+          chk.addEventListener("change", updateSafetyScore);
+        });
+        updateSafetyScore();
+      }
+
+      function updateSafetyScore() {
+        var total = safetyAuditItems.length;
+        var checked = document.querySelectorAll(".s-chk:checked").length;
+        var pct = Math.round((checked / total) * 100);
+        var txt = document.getElementById("safetyScoreText");
+        var fill = document.getElementById("safetyMeterFill");
+        if (txt) txt.textContent = pct + "% (" + checked + " / " + total + ")";
+        if (fill) fill.style.width = pct + "%";
+      }
+
+      function renderGOLibrary() {
+        var tbody = document.getElementById("goLibraryBody");
+        if (!tbody) return;
+        tbody.innerHTML = goLibraryData
+          .map(function (g) {
+            return (
+              "<tr>" +
+              "<td><strong>" + (currentLang === "hi" ? g.title_hi : g.title_en) + "</strong></td>" +
+              "<td>" + (currentLang === "hi" ? g.auth_hi : g.auth_en) + "</td>" +
+              "<td>" + (currentLang === "hi" ? g.desc_hi : g.desc_en) + "</td>" +
+              "</tr>"
+            );
+          })
+          .join("");
+      }
+
+      function renderFAQs() {
+        var container = document.getElementById("faqListContainer");
+        var searchEl = document.getElementById("faqSearchInput");
+        if (!container) return;
+        var q = searchEl ? searchEl.value.trim().toLowerCase() : "";
+
+        var list = faqData.filter(function (item) {
+          var catOk = activeFaqCat === "all" || item.cat === activeFaqCat;
+          var blob = (item.q_hi + " " + item.q_en + " " + item.a_hi + " " + item.a_en + " " + item.badge_hi + " " + item.badge_en).toLowerCase();
+          return catOk && (!q || blob.indexOf(q) !== -1);
+        });
+
+        if (list.length === 0) {
+          container.innerHTML =
+            '<div class="card" style="text-align:center;">' +
+            (currentLang === "hi"
+              ? "कोई मिलता-जुलता प्रश्न नहीं मिला। कृपया दूसरा शब्द खोजें।"
+              : "No matching FAQ found. Please try another keyword.") +
+            "</div>";
+          return;
+        }
+
+        container.innerHTML = list
+          .map(function (item, idx) {
+            return (
+              '<div class="faq-box' + (idx === 0 ? " open" : "") + '">' +
+              '<button type="button" class="faq-trigger">' +
+              "<div>" +
+              '<div class="faq-badge">' + (currentLang === "hi" ? item.badge_hi : item.badge_en) + "</div>" +
+              "<div>" + (currentLang === "hi" ? item.q_hi : item.q_en) + "</div>" +
+              "</div>" +
+              '<span class="faq-plus">+</span>' +
+              "</button>" +
+              '<div class="faq-body">' + (currentLang === "hi" ? item.a_hi : item.a_en) + "</div>" +
+              "</div>"
+            );
+          })
+          .join("");
+
+        container.querySelectorAll(".faq-trigger").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            btn.parentElement.classList.toggle("open");
+          });
+        });
+      }
+
+      function renderTemplate() {
+        var box = document.getElementById("tplPreviewBox");
+        if (box && templatesData[currentTplKey]) {
+          box.textContent = templatesData[currentTplKey][currentLang];
+        }
+      }
+
+      function renderCoordinators() {
+        var grid = document.getElementById("districtCoordGrid");
+        if (!grid) return;
+        grid.innerHTML = districtCoordinators
+          .map(function (c) {
+            return (
+              '<div class="coord-box">' +
+              '<div style="font-weight:800;font-size:0.98rem;color:var(--navy);">' + (currentLang === "hi" ? c.dist_hi : c.dist_en) + "</div>" +
+              '<div style="font-size:0.82rem;color:var(--green);font-weight:700;margin:4px 0;">✅ ' + (currentLang === "hi" ? c.status_hi : c.status_en) + "</div>" +
+              '<div style="font-size:0.82rem;color:var(--text-secondary);margin-bottom:10px;">📞 ' + c.contact + "</div>" +
+              '<button type="button" class="btn btn-navy apply-coord" style="width:100%;padding:7px 10px;font-size:0.8rem;">' +
+              (currentLang === "hi" ? "🚩 जिला संयोजक आवेदन करें" : "🚩 Apply as Coordinator") +
+              "</button>" +
+              "</div>"
+            );
+          })
+          .join("");
+
+        grid.querySelectorAll(".apply-coord").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            var mType = document.getElementById("mType");
+            var mName = document.getElementById("mName");
+            if (mType) mType.value = "जिला इकाई संयोजक हेतु इच्छुक (₹101/₹501)";
+            if (mName) mName.focus();
+            showToast(currentLang === "hi" ? "सदस्यता फॉर्म में जिला संयोजक विकल्प चुन लिया गया है।" : "District Coordinator selected in the membership form.");
+          });
+        });
+      }
+
+      function renderExecutiveRoster() {
+        var tbody = document.getElementById("execRosterBody");
+        if (!tbody) return;
+        tbody.innerHTML = executiveRoster
+          .map(function (r, idx) {
+            return (
+              "<tr>" +
+              "<td><strong>" + (idx + 1) + "</strong></td>" +
+              "<td>" + (currentLang === "hi" ? r.pos_hi : r.pos_en) + "</td>" +
+              "<td><strong>" + r.name + "</strong></td>" +
+              "</tr>"
+            );
+          })
+          .join("");
+      }
+
+      /* ----------------------------------------------------------------------
+         CALCULATOR, FORMS & COPY HANDLERS
+         ---------------------------------------------------------------------- */
+      var calcFeeBtn = document.getElementById("calcFeeBtn");
+      if (calcFeeBtn) {
+        calcFeeBtn.addEventListener("click", function () {
+          var prev = parseFloat(document.getElementById("prevAnnualFee").value);
+          var curr = parseFloat(document.getElementById("newAnnualFee").value);
+          var cpi = parseFloat(document.getElementById("cpiRate").value) || 5.5;
+          var res = document.getElementById("feeCalcResult");
+
+          if (!prev || !curr || prev <= 0 || curr <= 0) {
+            showToast(currentLang === "hi" ? "कृपया पिछले और वर्तमान सत्र की सही फीस दर्ज करें।" : "Please enter valid previous and current fees.");
+            return;
+          }
+
+          var maxPct = cpi + 5;
+          var maxAllowed = Math.round(prev * (1 + maxPct / 100));
+          var hikePct = (((curr - prev) / prev) * 100).toFixed(2);
+          var excess = curr - maxAllowed;
+
+          res.style.display = "block";
+          if (curr > maxAllowed) {
+            res.className = "result-alert warn";
+            res.innerHTML =
+              currentLang === "hi"
+                ? "<strong>⚠️ संभावित नियम उल्लंघन (अधिक फीस वृद्धि):</strong><br>• अधिकतम अनुमन्य वृद्धि (CPI " + cpi + "% + 5%): <strong>" + maxPct.toFixed(1) + "%</strong><br>• अधिकतम वैध वार्षिक फीस: <strong>₹" + maxAllowed.toLocaleString("en-IN") + "</strong><br>• मांगी गई वृद्धि: <strong>" + hikePct + "%</strong> (अतिरिक्त राशि: <strong>₹" + excess.toLocaleString("en-IN") + "</strong>)"
+                : "<strong>⚠️ Potential Violation (Excess Fee Hike):</strong><br>• Max Permissible Hike (CPI " + cpi + "% + 5%): <strong>" + maxPct.toFixed(1) + "%</strong><br>• Max Lawful Annual Fee: <strong>₹" + maxAllowed.toLocaleString("en-IN") + "</strong><br>• Demanded Increase: <strong>" + hikePct + "%</strong> (Excess: <strong>₹" + excess.toLocaleString("en-IN") + "</strong>)";
+          } else {
+            res.className = "result-alert ok";
+            res.innerHTML =
+              currentLang === "hi"
+                ? "<strong>✅ निर्धारित सीमा के भीतर:</strong><br>• अधिकतम अनुमन्य वार्षिक फीस (" + maxPct.toFixed(1) + "% तक): <strong>₹" + maxAllowed.toLocaleString("en-IN") + "</strong><br>• वर्तमान वृद्धि: <strong>" + hikePct + "%</strong>"
+                : "<strong>✅ Within Statutory Cap:</strong><br>• Max Permissible Annual Fee (up to " + maxPct.toFixed(1) + "%): <strong>₹" + maxAllowed.toLocaleString("en-IN") + "</strong><br>• Current Increase: <strong>" + hikePct + "%</strong>";
+          }
+        });
+      }
+
+      var sendAuditWaBtn = document.getElementById("sendAuditWaBtn");
+      if (sendAuditWaBtn) {
+        sendAuditWaBtn.addEventListener("click", function () {
+          var total = safetyAuditItems.length;
+          var missing = [];
+          document.querySelectorAll(".s-chk").forEach(function (chk, idx) {
+            if (!chk.checked) missing.push("• " + safetyAuditItems[idx].hi);
+          });
+          var checked = total - missing.length;
+          var pct = Math.round((checked / total) * 100);
+          var msg =
+            "*UPSPA स्कूल एवं परिवहन सुरक्षा ऑडिट रिपोर्ट*\n" +
+            "📊 *सुरक्षा स्कोर:* " + pct + "% (" + checked + "/" + total + ")\n" +
+            "⚠️ *अनुपस्थित मानक:*\n" + (missing.length ? missing.join("\n") : "सभी 10 मानक उपलब्ध हैं।") + "\n" +
+            "Sent via https://upspa.gt.tc";
+          window.open("https://wa.me/" + UPSPA_WA_PHONE + "?text=" + encodeURIComponent(msg), "_blank", "noopener,noreferrer");
+        });
+      }
+
+      var grievanceForm = document.getElementById("grievanceForm");
+      if (grievanceForm) {
+        grievanceForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+          var msg =
+            "*UPSPA अभिभावक शिकायत / सहायता अनुरोध*\n" +
+            "👤 *अभिभावक:* " + document.getElementById("gName").value.trim() + "\n" +
+            "📞 *मोबाइल:* " + document.getElementById("gPhone").value.trim() + "\n" +
+            "📍 *जनपद:* " + document.getElementById("gDistrict").value + "\n" +
+            "🏫 *विद्यालय:* " + document.getElementById("gSchool").value.trim() + " (" + document.getElementById("gBoard").value + ")\n" +
+            "⚠️ *समस्या श्रेणी:* " + document.getElementById("gIssue").value + "\n" +
+            "📝 *विवरण:* " + document.getElementById("gDesc").value.trim() + "\n" +
+            "Sent via https://upspa.gt.tc";
+          window.open("https://wa.me/" + UPSPA_WA_PHONE + "?text=" + encodeURIComponent(msg), "_blank", "noopener,noreferrer");
+          showToast(currentLang === "hi" ? "WhatsApp पर शिकायत संदेश खोला जा रहा है..." : "Opening WhatsApp with your grievance...");
+        });
+      }
+
+      var gEmailBtn = document.getElementById("gEmailBtn");
+      if (gEmailBtn) {
+        gEmailBtn.addEventListener("click", function () {
+          var name = document.getElementById("gName").value.trim() || "Parent";
+          var school = document.getElementById("gSchool").value.trim() || "School";
+          var district = document.getElementById("gDistrict").value;
+          var issue = document.getElementById("gIssue").value;
+          var desc = document.getElementById("gDesc").value.trim();
+          var subject = "UPSPA Grievance: " + issue + " - " + school + " (" + district + ")";
+          var body = "Parent Name: " + name + "\nDistrict: " + district + "\nSchool: " + school + "\nIssue: " + issue + "\n\nDetails:\n" + desc;
+          window.location.href = "mailto:upspainfo@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+        });
+      }
+
+      var membershipForm = document.getElementById("membershipForm");
+      if (membershipForm) {
+        membershipForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+          var name = document.getElementById("mName").value.trim();
+          var father = document.getElementById("mFather").value.trim();
+          var age = document.getElementById("mAge").value.trim();
+          var phone = document.getElementById("mPhone").value.trim();
+          var occ = document.getElementById("mOcc").value.trim();
+          var dist = document.getElementById("mDistrict").value;
+          var type = document.getElementById("mType").value;
+          var cSchool = document.getElementById("mChildSchool").value.trim();
+          var addr = document.getElementById("mAddress").value.trim();
+
+          var refId = "UPSPA-" + new Date().getFullYear() + "-" + Math.floor(1000 + Math.random() * 9000);
+          document.getElementById("cardMemberName").textContent = name;
+          document.getElementById("cardMemberDist").textContent = dist;
+          document.getElementById("cardMemberType").textContent = type;
+          document.getElementById("cardMemberId").textContent = refId;
+          document.getElementById("digitalIdCard").style.display = "block";
+
+          var msg =
+            "*UPSPA ऑनलाइन सदस्यता आवेदन*\n" +
+            "🆔 *संदर्भ:* " + refId + "\n" +
+            "👤 *नाम:* " + name + "\n" +
+            "👨‍👦 *पिता/पति:* " + father + "\n" +
+            "🎂 *आयु:* " + age + " वर्ष\n" +
+            "📞 *मोबाइल:* " + phone + "\n" +
+            "💼 *व्यवसाय:* " + occ + "\n" +
+            "📍 *जनपद:* " + dist + "\n" +
+            "🎖️ *श्रेणी:* " + type + "\n" +
+            "🎓 *स्कूल व कक्षा:* " + cSchool + "\n" +
+            "🏠 *पता:* " + addr + "\n" +
+            "Sent via https://upspa.gt.tc";
+          window.open("https://wa.me/" + UPSPA_WA_PHONE + "?text=" + encodeURIComponent(msg), "_blank", "noopener,noreferrer");
+          showToast(currentLang === "hi" ? "डिजिटल सदस्यता पास तैयार है और WhatsApp खुल रहा है..." : "Digital Member Pass generated & opening WhatsApp...");
+        });
+      }
+
+      var studentCornerForm = document.getElementById("studentCornerForm");
+      if (studentCornerForm) {
+        studentCornerForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+          var msg =
+            "*UPSPA छात्र रचनात्मक मंच प्रविष्टि*\n" +
+            "🎓 *विद्यार्थी:* " + document.getElementById("scName").value.trim() + "\n" +
+            "🏫 *कक्षा व स्कूल:* " + document.getElementById("scClass").value.trim() + "\n" +
+            "📍 *जनपद:* " + document.getElementById("scDistrict").value + "\n" +
+            "🎨 *प्रकार:* " + document.getElementById("scCategory").value + "\n" +
+            "✍️ *रचना:*\n" + document.getElementById("scContent").value.trim() + "\n" +
+            "Sent via https://upspa.gt.tc";
+          window.open("https://wa.me/" + UPSPA_WA_PHONE + "?text=" + encodeURIComponent(msg), "_blank", "noopener,noreferrer");
+          showToast(currentLang === "hi" ? "WhatsApp पर प्रविष्टि खोली जा रही है..." : "Opening WhatsApp with student entry...");
+        });
+      }
+
+      var copyTplBtn = document.getElementById("copyTplBtn");
+      if (copyTplBtn) {
+        copyTplBtn.addEventListener("click", function () {
+          var txt = document.getElementById("tplPreviewBox").textContent;
+          copyPlainText(txt, currentLang === "hi" ? "✅ आवेदन प्रारूप कॉपी हो गया!" : "✅ Application draft copied!");
+        });
+      }
+
+      var copyWaLinkBtn = document.getElementById("copyWaLinkBtn");
+      if (copyWaLinkBtn) {
+        copyWaLinkBtn.addEventListener("click", function () {
+          copyPlainText(UPSPA_WA_GROUP, currentLang === "hi" ? "✅ WhatsApp ग्रुप लिंक कॉपी हो गया!" : "✅ WhatsApp Group link copied!");
+        });
+      }
+
+      document.querySelectorAll("#faqCatPills .cat-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          document.querySelectorAll("#faqCatPills .cat-btn").forEach(function (b) {
+            b.classList.remove("active");
+          });
+          btn.classList.add("active");
+          activeFaqCat = btn.getAttribute("data-cat");
+          renderFAQs();
+        });
+      });
+
+      var faqSearch = document.getElementById("faqSearchInput");
+      if (faqSearch) {
+        faqSearch.addEventListener("input", renderFAQs);
+      }
+
+      document.querySelectorAll(".tpl-tab").forEach(function (tab) {
+        tab.addEventListener("click", function () {
+          document.querySelectorAll(".tpl-tab").forEach(function (t) {
+            t.classList.remove("active");
+          });
+          tab.classList.add("active");
+          currentTplKey = tab.getAttribute("data-tpl");
+          renderTemplate();
+        });
+      });
+
+      /* ----------------------------------------------------------------------
+         STUDENT QUIZ ENGINE
+         ---------------------------------------------------------------------- */
+      var qIndex = 0;
+      var qScore = 0;
+      var qLocked = false;
+
+      function renderQuiz() {
+        var q = quizQuestions[qIndex];
+        var prog = document.getElementById("quizProg");
+        var sc = document.getElementById("quizScoreTxt");
+        var qTxt = document.getElementById("quizQText");
+        var optsBox = document.getElementById("quizOptsContainer");
+        var expBox = document.getElementById("quizExpBox");
+        var nextBtn = document.getElementById("quizNextBtn");
+        if (!q || !optsBox) return;
+
+        prog.textContent = (currentLang === "hi" ? "प्रश्न " : "Question ") + (qIndex + 1) + " / " + quizQuestions.length;
+        sc.textContent = (currentLang === "hi" ? "स्कोर: " : "Score: ") + qScore;
+        qTxt.textContent = currentLang === "hi" ? q.q_hi : q.q_en;
+        expBox.style.display = "none";
+        nextBtn.style.display = "none";
+        qLocked = false;
+
+        var opts = currentLang === "hi" ? q.opts_hi : q.opts_en;
+        optsBox.innerHTML = opts
+          .map(function (o, idx) {
+            return '<button type="button" class="q-opt" data-idx="' + idx + '">' + String.fromCharCode(65 + idx) + ". " + o + "</button>";
+          })
+          .join("");
+
+        optsBox.querySelectorAll(".q-opt").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            if (qLocked) return;
+            qLocked = true;
+            var picked = parseInt(btn.getAttribute("data-idx"), 10);
+            var all = optsBox.querySelectorAll(".q-opt");
+            if (picked === q.ans) {
+              btn.classList.add("correct");
+              qScore++;
+              sc.textContent = (currentLang === "hi" ? "स्कोर: " : "Score: ") + qScore;
+            } else {
+              btn.classList.add("wrong");
+              all[q.ans].classList.add("correct");
+            }
+            all.forEach(function (b) {
+              b.disabled = true;
+            });
+            expBox.innerHTML =
+              "<strong>" +
+              (picked === q.ans
+                ? currentLang === "hi" ? "🎉 सही उत्तर! " : "🎉 Correct! "
+                : currentLang === "hi" ? "ℹ️ सही जानकारी: " : "ℹ️ Explanation: ") +
+              "</strong>" +
+              (currentLang === "hi" ? q.exp_hi : q.exp_en);
+            expBox.style.display = "block";
+
+            if (qIndex < quizQuestions.length - 1) {
+              nextBtn.style.display = "inline-flex";
+            } else {
+              expBox.innerHTML +=
+                '<div style="margin-top:8px;padding:8px 10px;background:var(--navy);color:#fff;border-radius:6px;">🏆 ' +
+                (currentLang === "hi"
+                  ? "क्विज़ पूर्ण! अंतिम स्कोर: " + qScore + " / " + quizQuestions.length
+                  : "Quiz Completed! Final Score: " + qScore + " / " + quizQuestions.length) +
+                "</div>";
+            }
+          });
+        });
+      }
+
+      var quizNextBtn = document.getElementById("quizNextBtn");
+      if (quizNextBtn) {
+        quizNextBtn.addEventListener("click", function () {
+          if (qIndex < quizQuestions.length - 1) {
+            qIndex++;
+            renderQuiz();
+          }
+        });
+      }
+
+      var quizRestartBtn = document.getElementById("quizRestartBtn");
+      if (quizRestartBtn) {
+        quizRestartBtn.addEventListener("click", function () {
+          qIndex = 0;
+          qScore = 0;
+          renderQuiz();
+        });
+      }
+
+      /* ----------------------------------------------------------------------
+         SAFE SCHOOL BUS MINI-GAME
+         ---------------------------------------------------------------------- */
+      var canvas = document.getElementById("busCanvas");
+      var ctx = canvas ? canvas.getContext("2d") : null;
+      var gameActive = false;
+      var gameRaf = null;
+      var gScore = 0;
+      var gLives = 3;
+      var gBest = parseInt(safeGet("upspa_bus_best", "0"), 10) || 0;
+      var gmBestEl = document.getElementById("gmBest");
+      if (gmBestEl) gmBestEl.textContent = gBest;
+
+      var busState = { x: 160, w: 62, h: 32 };
+      var drops = [];
+      var tick = 0;
+
+      function sizeBusCanvas() {
+        if (!canvas || !canvas.parentElement) return;
+        var rect = canvas.parentElement.getBoundingClientRect();
+        canvas.width = Math.max(280, Math.floor(rect.width));
+        canvas.height = Math.max(240, Math.floor(rect.height));
+        busState.x = Math.min(busState.x, canvas.width - busState.w);
+        drawIdleBus();
+      }
+
+      function paintBus() {
+        if (!ctx) return;
+        var y = canvas.height - 72;
+        ctx.fillStyle = "#FACC15";
+        ctx.fillRect(busState.x, y, busState.w, busState.h);
+        ctx.strokeStyle = "#0B245B";
+        ctx.lineWidth = 2;
+        ctx.strokeRect(busState.x, y, busState.w, busState.h);
+
+        ctx.fillStyle = "#0B245B";
+        ctx.fillRect(busState.x + 8, y + 6, 12, 10);
+        ctx.fillRect(busState.x + 25, y + 6, 12, 10);
+        ctx.fillRect(busState.x + 42, y + 6, 12, 10);
+
+        ctx.fillStyle = "#111827";
+        ctx.beginPath();
+        ctx.arc(busState.x + 15, y + busState.h, 7, 0, Math.PI * 2);
+        ctx.arc(busState.x + busState.w - 15, y + busState.h, 7, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      function drawIdleBus() {
+        if (!ctx || gameActive) return;
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        ctx.fillStyle = "#334155";
+        ctx.fillRect(0, canvas.height - 42, canvas.width, 42);
+        paintBus();
+        ctx.fillStyle = document.documentElement.getAttribute("data-theme") === "dark" ? "#F8FAFC" : "#0B245B";
+        ctx.font = "bold 15px sans-serif";
+        ctx.textAlign = "center";
+        ctx.fillText(
+          currentLang === "hi" ? "▶️ 'गेम शुरू करें' दबाएं और सुरक्षा व ज्ञान बटोरें!" : "▶️ Press 'Start Game' to collect Safety & Books!",
+          canvas.width / 2,
+          canvas.height / 2 - 12
+        );
+      }
+
+      function runBusGame() {
+        if (!ctx || !gameActive) return;
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        ctx.fillStyle = "#334155";
+        ctx.fillRect(0, canvas.height - 42, canvas.width, 42);
+
+        tick++;
+        if (tick % 46 === 0) {
+          var goodList = [
+            { icon: "📚", good: true, pts: 10 },
+            { icon: "🛡️", good: true, pts: 15 },
+            { icon: "⛑️", good: true, pts: 15 },
+            { icon: "🧰", good: true, pts: 20 }
+          ];
+          var isGood = Math.random() < 0.72;
+          var item = isGood ? goodList[Math.floor(Math.random() * goodList.length)] : { icon: "⚠️", good: false, pts: 0 };
+          drops.push({
+            x: 22 + Math.random() * (canvas.width - 44),
+            y: -18,
+            vy: 2.3 + Math.min(2.4, gScore / 120),
+            icon: item.icon,
+            good: item.good,
+            pts: item.pts
+          });
+        }
+
+        var busY = canvas.height - 72;
+        ctx.font = "25px sans-serif";
+        ctx.textAlign = "center";
+
+        for (var i = drops.length - 1; i >= 0; i--) {
+          var d = drops[i];
+          d.y += d.vy;
+          ctx.fillText(d.icon, d.x, d.y);
+
+          if (d.y >= busY && d.y <= busY + busState.h + 10 && d.x >= busState.x - 10 && d.x <= busState.x + busState.w + 10) {
+            if (d.good) {
+              gScore += d.pts;
+              document.getElementById("gmScore").textContent = gScore;
+              if (gScore > gBest) {
+                gBest = gScore;
+                safeSet("upspa_bus_best", String(gBest));
+                document.getElementById("gmBest").textContent = gBest;
+              }
+            } else {
+              gLives--;
+              document.getElementById("gmLives").textContent = gLives;
+              if (gLives <= 0) {
+                gameActive = false;
+                paintBus();
+                ctx.fillStyle = "#DC2626";
+                ctx.font = "bold 19px sans-serif";
+                ctx.fillText(
+                  currentLang === "hi" ? "गेम समाप्त! आपका स्कोर: " + gScore : "Game Over! Your Score: " + gScore,
+                  canvas.width / 2,
+                  canvas.height / 2
+                );
+                return;
+              }
+            }
+            drops.splice(i, 1);
+            continue;
+          }
+          if (d.y > canvas.height + 20) drops.splice(i, 1);
+        }
+
+        paintBus();
+        gameRaf = requestAnimationFrame(runBusGame);
+      }
+
+      function shiftBus(dx) {
+        if (!canvas) return;
+        busState.x = Math.max(4, Math.min(canvas.width - busState.w - 4, busState.x + dx));
+        if (!gameActive) drawIdleBus();
+      }
+
+      var busStartBtn = document.getElementById("busStartBtn");
+      if (busStartBtn) {
+        busStartBtn.addEventListener("click", function () {
+          gScore = 0;
+          gLives = 3;
+          drops = [];
+          tick = 0;
+          gameActive = true;
+          document.getElementById("gmScore").textContent = "0";
+          document.getElementById("gmLives").textContent = "3";
+          cancelAnimationFrame(gameRaf);
+          runBusGame();
+        });
+      }
+
+      var busLeftBtn = document.getElementById("busLeftBtn");
+      var busRightBtn = document.getElementById("busRightBtn");
+      if (busLeftBtn) busLeftBtn.addEventListener("click", function () { shiftBus(-36); });
+      if (busRightBtn) busRightBtn.addEventListener("click", function () { shiftBus(36); });
+
+      window.addEventListener("keydown", function (e) {
+        var gp = document.getElementById("gamePanel");
+        if (!gp || gp.style.display === "none") return;
+        if (e.key === "ArrowLeft") shiftBus(-32);
+        if (e.key === "ArrowRight") shiftBus(32);
+      });
+
+      if (canvas) {
+        canvas.addEventListener("touchmove", function (e) {
+          e.preventDefault();
+          var r = canvas.getBoundingClientRect();
+          var tx = e.touches[0].clientX - r.left;
+          busState.x = Math.max(4, Math.min(canvas.width - busState.w - 4, tx - busState.w / 2));
+        }, { passive: false });
+      }
+
+      /* Student Zone Tab Switcher */
+      var tabQuizBtn = document.getElementById("tabQuizBtn");
+      var tabGameBtn = document.getElementById("tabGameBtn");
+      var tabCornerBtn = document.getElementById("tabCornerBtn");
+
+      function showZoneTab(which) {
+        [tabQuizBtn, tabGameBtn, tabCornerBtn].forEach(function (b) {
+          if (b) b.classList.remove("active");
+        });
+        document.getElementById("quizPanel").style.display = which === "quiz" ? "block" : "none";
+        document.getElementById("gamePanel").style.display = which === "game" ? "block" : "none";
+        document.getElementById("cornerPanel").style.display = which === "corner" ? "block" : "none";
+
+        if (which === "quiz" && tabQuizBtn) {
+          tabQuizBtn.classList.add("active");
+          gameActive = false;
+        } else if (which === "game" && tabGameBtn) {
+          tabGameBtn.classList.add("active");
+          sizeBusCanvas();
+        } else if (which === "corner" && tabCornerBtn) {
+          tabCornerBtn.classList.add("active");
+          gameActive = false;
+        }
+      }
+
+      if (tabQuizBtn) tabQuizBtn.addEventListener("click", function () { showZoneTab("quiz"); });
+      if (tabGameBtn) tabGameBtn.addEventListener("click", function () { showZoneTab("game"); });
+      if (tabCornerBtn) tabCornerBtn.addEventListener("click", function () { showZoneTab("corner"); });
+
+      window.addEventListener("resize", sizeBusCanvas);
+
+      /* ----------------------------------------------------------------------
+         INITIALIZE PORTAL ON LOAD
+         ---------------------------------------------------------------------- */
+      populateDistrictDropdowns();
+      var savedTheme = safeGet("upspa_theme", "light");
+      var savedLang = safeGet("upspa_lang", "hi");
+      setTheme(savedTheme);
+      setLanguage(savedLang);
+      sizeBusCanvas();
+
+      var visits = (parseInt(safeGet("upspa_visits", "1084"), 10) || 1084) + 1;
+      safeSet("upspa_visits", String(visits));
+      var vc = document.getElementById("visitCounter");
+      if (vc) vc.textContent = visits.toLocaleString("en-IN");
+    });
+  </script>
+</body>
+</html>
